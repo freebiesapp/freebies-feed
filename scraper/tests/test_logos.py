@@ -96,17 +96,18 @@ class LogoTests(unittest.TestCase):
 
     def test_uses_app_store_when_site_has_no_icon(self):
         import json as _json
-        search = logos.APP_STORE_SEARCH + "Dropbox"
+        import appinfo
+        search = appinfo.SEARCH_URL + "Dropbox"
         fetcher = FakeFetcher({search: _json.dumps({"results": [
             {"trackName": "Dropbox", "artistName": "Dropbox, Inc.", "artworkUrl512": "https://is1.mzstatic.com/dropbox512.png"}]})}, {})
-        old_gap, logos.APP_STORE_GAP = logos.APP_STORE_GAP, 0
+        old_gap, appinfo.SEARCH_GAP = appinfo.SEARCH_GAP, 0
         try:
             with tempfile.TemporaryDirectory() as tmp:
                 f = self.finder(fetcher, tmp)
                 self.assertEqual(f.logo_for("https://www.dropbox.com/plans", "Dropbox"),
                                  "https://is1.mzstatic.com/dropbox512.png")
         finally:
-            logos.APP_STORE_GAP = old_gap
+            appinfo.SEARCH_GAP = old_gap
 
     def test_old_misses_are_retried(self):
         with tempfile.TemporaryDirectory() as tmp:

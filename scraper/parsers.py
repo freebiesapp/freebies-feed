@@ -291,6 +291,19 @@ def parse_freestuff_detail(html: str, url: str) -> dict:
             except ValueError:
                 pass
 
+    # "What you get": the short paragraphs under that heading, for the app's About screen.
+    heading = next((h for h in main.find_all(["h2", "h3"]) if clean(h.get_text()).lower() == "what you get"), None)
+    if heading is not None:
+        details = []
+        for sib in heading.find_next_siblings():
+            if sib.name in ("h1", "h2", "h3"):
+                break
+            text = clean(sib.get_text(" "))
+            if 6 <= len(text) <= 300 and text.lower() not in ("terms apply.", "terms apply"):
+                details.append(text)
+        if details:
+            out["details"] = details[:4]
+
     out["requiresPaymentCard"] = not re.search(r"no (?:credit )?card|without (?:a )?card", text, re.I)
 
     # Eligibility: the first sentence that talks about who can get it.
@@ -329,6 +342,8 @@ def build_freestuff_offer(item: dict, detail: dict | None, *, featured: bool, no
             offer["billingPeriod"] = detail["billingPeriod"]
     if detail.get("eligibility"):
         offer["eligibility"] = detail["eligibility"]
+    if detail.get("details"):
+        offer["details"] = detail["details"]
     logo = detail.get("logo") or item.get("logo")
     if logo:
         offer["logoURL"] = logo

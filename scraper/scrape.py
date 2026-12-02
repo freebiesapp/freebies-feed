@@ -31,6 +31,7 @@ from urllib.robotparser import RobotFileParser
 
 import requests
 
+import appinfo
 import logos
 import parsers
 
@@ -318,7 +319,9 @@ def run(fetcher, out_path: Path, *, only: str | None = None, max_details: int | 
     stamp = now.strftime("%Y%m%dT%H%M%SZ")
 
     previous_feed = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else None
-    logo_finder = logos.LogoFinder(fetcher, out_path.parent / "logo-cache.json", now)
+    app_store = appinfo.AppStore(fetcher)
+    logo_finder = logos.LogoFinder(fetcher, out_path.parent / "logo-cache.json", now, app_store)
+    about_finder = appinfo.AboutFinder(app_store, out_path.parent / "app-cache.json", now)
     previous_offers = previous_feed.get("offers", []) if previous_feed else []
 
     all_offers, new_changes, statuses, succeeded = [], [], [], 0
@@ -340,6 +343,8 @@ def run(fetcher, out_path: Path, *, only: str | None = None, max_details: int | 
         succeeded += 1
         sharper = logos.upgrade_logos(offers, logo_finder)
         log.info("  %d offers got a sharper brand icon (%d sites checked so far)", sharper, logo_finder.lookups)
+        with_about = appinfo.attach_about(offers, about_finder)
+        log.info("  %d offers have App Store details", with_about)
         all_offers.extend(offers)
         statuses.append({"name": source.name, "url": source.url, "ok": True, "count": len(offers), "fetchedAt": now_iso})
         if previous_feed is not None:   # the very first run is the baseline: nothing is "new"
@@ -365,6 +370,7 @@ def run(fetcher, out_path: Path, *, only: str | None = None, max_details: int | 
     tmp.write_text(json.dumps(feed, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     tmp.replace(out_path)
     logo_finder.save()
+    about_finder.save()
     log.info("Wrote %s", out_path)
     return 0
 
