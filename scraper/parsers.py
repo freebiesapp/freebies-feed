@@ -18,6 +18,7 @@ from bs4 import BeautifulSoup
 FS_BASE = "https://freestuff.com"
 FS_SOURCE = "FreeStuff"
 TFG_SOURCE = "The Freebie Guy"
+TFG_PAGE = "https://thefreebieguy.com/birthday-freebies/"
 
 # ---------------------------------------------------------------------------
 # Small helpers
@@ -332,6 +333,7 @@ def build_freestuff_offer(item: dict, detail: dict | None, *, featured: bool, no
         "isFeatured": featured,
         "lastVerified": now_iso,
         "source": FS_SOURCE,
+        "sourcePageURL": item["url"],     # the FreeStuff page this offer was read from
     }
     duration = find_duration(title) or find_duration_after_for(summary)
     if duration and item["kind"] == "freeTrial":
@@ -442,6 +444,7 @@ def build_tfg_offers(rows: list[dict], *, now_iso: str) -> list[dict]:
             "isFeatured": False,
             "lastVerified": now_iso,
             "source": TFG_SOURCE,
+            "sourcePageURL": TFG_PAGE,
         }
         validity = find_validity(row["text"])
         if validity:

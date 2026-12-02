@@ -58,6 +58,7 @@ class FreeStuffTests(unittest.TestCase):
         self.assertEqual((strava["priceAfterTrial"], strava["billingPeriod"]), (79.99, "year"))
         self.assertEqual(strava["category"], "fitness")
         self.assertEqual(strava["signUpURL"], "https://www.strava.com/subscribe")
+        self.assertEqual(strava["sourcePageURL"], "https://freestuff.com/deals/2026/10/strava-30-day-free-trial-2/")
 
         music = parsers.build_freestuff_offer(
             by_brand["Amazon Music"],
@@ -93,6 +94,7 @@ class FreebieGuyTests(unittest.TestCase):
 
     def test_categories_and_validity(self):
         self.assertEqual(self.offers["Applebee’s"]["category"], "food")
+        self.assertEqual(self.offers["Applebee’s"]["sourcePageURL"], "https://thefreebieguy.com/birthday-freebies/")
         self.assertEqual(self.offers["Sephora"]["category"], "shopping")
         self.assertEqual(self.offers["AMC Theatres"]["category"], "other")
         self.assertEqual(self.offers["Dutch Bros."]["duration"], {"value": 30, "unit": "day"})
