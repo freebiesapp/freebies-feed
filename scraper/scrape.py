@@ -31,6 +31,7 @@ from urllib.robotparser import RobotFileParser
 
 import requests
 
+import logos
 import parsers
 
 log = logging.getLogger("scraper")
@@ -114,6 +115,29 @@ class LiveFetcher:
                 time.sleep(3 * (attempt + 1))
         raise FetchError(f"giving up on {url}: {last_error}")
 
+    def get_bytes(self, url: str, max_bytes: int = 2_000_000) -> tuple[bytes, str]:
+        """Downloads a small file such as an icon. Same robots.txt and politeness rules as get()."""
+        rp = self._robots_for(url)
+        if not rp.can_fetch(self.user_agent, url):
+            raise FetchError(f"robots.txt disallows {url}")
+        host = urlparse(url).netloc
+        elapsed = time.monotonic() - self._last_request.get(host, 0)
+        if elapsed < self.delay:
+            time.sleep(self.delay - elapsed)
+        self._last_request[host] = time.monotonic()
+        try:
+            with self.session.get(url, timeout=15, stream=True) as resp:
+                if resp.status_code != 200:
+                    raise FetchError(f"HTTP {resp.status_code} for {url}")
+                data = b""
+                for chunk in resp.iter_content(65536):
+                    data += chunk
+                    if len(data) > max_bytes:
+                        raise FetchError(f"{url} is too big")
+                return data, resp.headers.get("Content-Type", "").split(";")[0].strip().lower()
+        except requests.RequestException as exc:
+            raise FetchError(f"{url}: {exc}") from exc
+
 
 class FixtureFetcher:
     """Reads saved HTML instead of the network (for tests and offline runs).
@@ -122,6 +146,8 @@ class FixtureFetcher:
     freestuff /deals/.../x/ -> freestuff_deal_x.html
     freebie guy page      -> tfg_birthday.html
     """
+
+    offline = True
 
     def __init__(self, folder: Path):
         self.folder = Path(folder)
@@ -140,6 +166,9 @@ class FixtureFetcher:
         if not path.exists():
             raise FetchError(f"no fixture file {path.name}")
         return path.read_text(encoding="utf-8")
+
+    def get_bytes(self, url: str, max_bytes: int = 2_000_000) -> tuple[bytes, str]:
+        raise FetchError(f"no fixture for {url}")
 
 
 # ---------------------------------------------------------------------------
@@ -289,6 +318,7 @@ def run(fetcher, out_path: Path, *, only: str | None = None, max_details: int | 
     stamp = now.strftime("%Y%m%dT%H%M%SZ")
 
     previous_feed = json.loads(out_path.read_text(encoding="utf-8")) if out_path.exists() else None
+    logo_finder = logos.LogoFinder(fetcher, out_path.parent / "logo-cache.json", now)
     previous_offers = previous_feed.get("offers", []) if previous_feed else []
 
     all_offers, new_changes, statuses, succeeded = [], [], [], 0
@@ -308,6 +338,8 @@ def run(fetcher, out_path: Path, *, only: str | None = None, max_details: int | 
             continue
 
         succeeded += 1
+        sharper = logos.upgrade_logos(offers, logo_finder)
+        log.info("  %d offers got a sharper brand icon (%d sites checked so far)", sharper, logo_finder.lookups)
         all_offers.extend(offers)
         statuses.append({"name": source.name, "url": source.url, "ok": True, "count": len(offers), "fetchedAt": now_iso})
         if previous_feed is not None:   # the very first run is the baseline: nothing is "new"
@@ -332,6 +364,7 @@ def run(fetcher, out_path: Path, *, only: str | None = None, max_details: int | 
     tmp = out_path.with_suffix(".tmp")
     tmp.write_text(json.dumps(feed, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     tmp.replace(out_path)
+    logo_finder.save()
     log.info("Wrote %s", out_path)
     return 0
 
