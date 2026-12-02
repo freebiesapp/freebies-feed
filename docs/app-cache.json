@@ -634,6 +634,16 @@
   },
   "checked": "2026-12-02T19:01:50Z"
  },
+ "buildabear.com": {
+  "about": {
+   "appName": "Build-A-Bear Heart Messages",
+   "appStoreURL": "https://apps.apple.com/us/app/build-a-bear-heart-messages/id6804260080",
+   "genre": "Lifestyle",
+   "source": "App Store",
+   "summary": "Create meaningful moments for your child with Heart Messages Teddy and the Build-A-Bear Heart Messages app."
+  },
+  "checked": "2026-12-02T19:25:12Z"
+ },
  "canva.com": {
   "about": {
    "appName": "Canva: AI Video & Photo Editor",
@@ -757,6 +767,38 @@
    "summary": "Like a tiny Chipotle that lives in your phone, our app lets you order real, delicious food for pickup or delivery."
   },
   "checked": "2026-12-02T19:01:50Z"
+ },
+ "chuckecheese.com": {
+  "about": {
+   "appName": "Chuck E. Cheese Fun Pass",
+   "appStoreURL": "https://apps.apple.com/us/app/chuck-e-cheese-fun-pass/id1561570752",
+   "genre": "Food & Drink",
+   "rating": 4.9,
+   "ratingCount": 123249,
+   "source": "App Store",
+   "summary": "Available exclusively to Chuck E. Cheese members, the Chuck E. Cheese App makes it easy for Fun Passholders to redeem their benefits, including gameplay and food & beverage discounts, right from their phone."
+  },
+  "checked": "2026-12-02T19:25:12Z"
+ },
+ "cinemark.com": {
+  "about": {
+   "appName": "Cinemark Theatres",
+   "appStoreURL": "https://apps.apple.com/us/app/cinemark-theatres/id435965836",
+   "features": [
+    "Get tickets in advance",
+    "Reserve your seats",
+    "Access your Cinemark Movie Rewards account",
+    "Browse your favorite theatres",
+    "View your Gift Card balance",
+    "View ticket purchase history"
+   ],
+   "genre": "Entertainment",
+   "rating": 4.9,
+   "ratingCount": 894892,
+   "source": "App Store",
+   "summary": "Introducing the updated Cinemark Theatres app. Enjoy easy access to showtimes, movie tickets & info, and the Cinemark Movie Rewards program!"
+  },
+  "checked": "2026-12-02T19:25:12Z"
  },
  "cinnabon.com": {
   "about": {
@@ -996,6 +1038,26 @@
    "summary": "Dashlane is more than just a password manager. It's automated protection that stays on guard, so you don't have to. Dashlane actively monitors for password leaks and scams so you can browse with total confidence."
   },
   "checked": "2026-12-02T19:01:50Z"
+ },
+ "daveandbusters.com": {
+  "about": {
+   "appName": "D&B Rewards",
+   "appStoreURL": "https://apps.apple.com/us/app/d-b-rewards/id1465097956",
+   "features": [
+    "LEVEL UP by playing games to earn rewards & status",
+    "View your tier level & progress to the next tier",
+    "Complete challenges and keep track of your progress",
+    "Skip the Kiosk: purchase and re-charge your cards on the go",
+    "View chip balances & tickets levels from your phone",
+    "Tap to activate games with a digital Power Card®"
+   ],
+   "genre": "Entertainment",
+   "rating": 4.8,
+   "ratingCount": 195021,
+   "source": "App Store",
+   "summary": "Download FUN & Rewards straight to your phone with the new Dave & Buster’s app! D&B Rewards is bigger & better with a whole new look and new ways to earn rewards."
+  },
+  "checked": "2026-12-02T19:25:12Z"
  },
  "deezer.com": {
   "about": {
@@ -2145,6 +2207,14 @@
   },
   "checked": "2026-12-02T19:01:50Z"
  },
+ "medievaltimes.com": {
+  "about": {
+   "source": "medievaltimes.com",
+   "sourceURL": "https://www.medievaltimes.com/birthday-code",
+   "summary": "Join the Birthday Fellowship for free, and get a special birthday code for the best offer of the year to use during your birthday month!"
+  },
+  "checked": "2026-12-02T19:25:12Z"
+ },
  "meltingpot.com": {
   "about": {
    "appName": "Melting Pot",
@@ -2575,6 +2645,26 @@
   },
   "checked": "2026-12-02T19:01:50Z"
  },
+ "petsmart.com": {
+  "about": {
+   "appName": "PetSmart",
+   "appStoreURL": "https://apps.apple.com/us/app/petsmart/id1175467091",
+   "features": [
+    "With in-app shopping, you can get all your pet essentials in one place. In a rush? Get your order in 1 hour with buy online pick up in store",
+    "Sign up for our Treats Rewards loyalty program. You’ll earn points every time your shop & you can manage your account through the app",
+    "Get your pet looking fresh with in-app salon booking, appointment management & easy rebooking",
+    "Check Doggie Day Camp availability",
+    "Make & manage PetsHotel reservations",
+    "Tailor the app experience to your entire pet family with personalized offers & content"
+   ],
+   "genre": "Shopping",
+   "rating": 4.0,
+   "ratingCount": 31513,
+   "source": "App Store",
+   "summary": "At PetSmart, we know being a pet parent is one of life’s most rewarding experiences. It also raises many questions! So, we’ve built our app to be a valued resource for every step of your journey as a pet parent."
+  },
+  "checked": "2026-12-02T19:25:12Z"
+ },
  "pfchangs.com": {
   "about": {
    "appName": "P.F. Chang's",
@@ -2846,6 +2936,26 @@
    "summary": "Red Robin Gourmet Burgers, Steak Fries, Wings, Monster Milkshakes, and more are just a few taps away."
   },
   "checked": "2026-12-02T19:01:50Z"
+ },
+ "regmovies.com": {
+  "about": {
+   "appName": "Regal: Movie Tickets Made Easy",
+   "appStoreURL": "https://apps.apple.com/us/app/regal-movie-tickets-made-easy/id502912815",
+   "features": [
+    "Purchase tickets instantly and securely",
+    "Find last-minute tickets at a theatre near you",
+    "Get tickets for upcoming films and be ready to see them as soon as they’re released",
+    "Use your mobile ticket to skip the line and get straight to the action",
+    "Visit your favorite Regal theatres and catch the latest releases",
+    "Easily find theatres in other locations"
+   ],
+   "genre": "Entertainment",
+   "rating": 4.6,
+   "ratingCount": 62626,
+   "source": "App Store",
+   "summary": "With the Regal app, going to the theatre has never been easier."
+  },
+  "checked": "2026-12-02T19:25:12Z"
  },
  "ritasice.com": {
   "about": {
@@ -3726,5 +3836,17 @@
    "summary": "Craving Zaxbys saucy, flavor-full food? We have a NEW app to give your taste buds what they demand — fast."
   },
   "checked": "2026-12-02T19:01:50Z"
+ },
+ "zipscarwash.com": {
+  "about": {
+   "appName": "ZIPS Car Wash",
+   "appStoreURL": "https://apps.apple.com/us/app/zips-car-wash/id6451449014",
+   "genre": "Business",
+   "rating": 4.3,
+   "ratingCount": 6163,
+   "source": "App Store",
+   "summary": "Rewards, Savings & Shine. Now Available in the ZIPS Car Wash Mobile App. Earn points for all in-app purchases and redeem points for rewards that you want. Plus manage your membership and all vehicles tied to your account in your app garage."
+  },
+  "checked": "2026-12-02T19:25:12Z"
  }
 }
