@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "offers-bot"
           git config user.email "offers-bot@users.noreply.github.com"
-          git add docs/offers.json docs/logo-cache.json
+          git add docs/
           if git diff --cached --quiet; then
             echo "No changes to the feed."
             exit 0
