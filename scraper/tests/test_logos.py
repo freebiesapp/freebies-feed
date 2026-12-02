@@ -1,0 +1,88 @@
+"""Run from the scraper folder:  python -m unittest discover tests"""
+import io
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
+import logos  # noqa: E402
+from scrape import FetchError  # noqa: E402
+
+HOME = """<html><head>
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="/icon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon-180.png">
+<link rel="icon" type="image/png" sizes="192x192" href="https://cdn.brand.com/icon-192.png">
+<link rel="mask-icon" href="/safari.svg">
+</head></html>"""
+
+
+def png(size):
+    from PIL import Image
+    buf = io.BytesIO()
+    Image.new("RGBA", (size, size), (255, 0, 0, 255)).save(buf, "PNG")
+    return buf.getvalue()
+
+
+class FakeFetcher:
+    def __init__(self, pages, files):
+        self.pages, self.files, self.calls = pages, files, 0
+
+    def get(self, url):
+        self.calls += 1
+        if url in self.pages:
+            return self.pages[url]
+        raise FetchError("404")
+
+    def get_bytes(self, url, max_bytes=0):
+        self.calls += 1
+        if url in self.files:
+            return self.files[url], "image/png"
+        raise FetchError("404")
+
+
+class LogoTests(unittest.TestCase):
+    now = datetime(2026, 12, 2, tzinfo=timezone.utc)
+
+    def test_candidates_order(self):
+        urls = logos.icon_candidates(HOME, "https://www.brand.com/")
+        self.assertEqual(urls, ["https://cdn.brand.com/icon-192.png", "https://www.brand.com/apple-touch-icon-180.png"])
+
+    def finder(self, fetcher, tmp):
+        return logos.LogoFinder(fetcher, Path(tmp) / "logo-cache.json", self.now)
+
+    def test_picks_largest_real_image_and_caches(self):
+        fetcher = FakeFetcher({"https://www.brand.com/": HOME},
+                              {"https://cdn.brand.com/icon-192.png": png(192)})
+        with tempfile.TemporaryDirectory() as tmp:
+            f = self.finder(fetcher, tmp)
+            self.assertEqual(f.logo_for("https://shop.brand.com/rewards"), "https://cdn.brand.com/icon-192.png")
+            f.save()
+            again = self.finder(fetcher, tmp)
+            before = fetcher.calls
+            self.assertEqual(again.logo_for("https://www.brand.com/x"), "https://cdn.brand.com/icon-192.png")
+            self.assertEqual(fetcher.calls, before)   # served from the cache
+
+    def test_rejects_small_and_falls_back_to_standard_path(self):
+        fetcher = FakeFetcher({"https://www.brand.com/": HOME},
+                              {"https://cdn.brand.com/icon-192.png": png(64),        # lies about its size
+                               "https://www.brand.com/apple-touch-icon.png": png(180)})
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(self.finder(fetcher, tmp).logo_for("https://brand.com/"),
+                             "https://www.brand.com/apple-touch-icon.png")
+
+    def test_no_icon_keeps_existing_logo(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            f = self.finder(FakeFetcher({}, {}), tmp)
+            offers = [{"signUpURL": "https://nothing.com/", "logoURL": "https://old/logo.png"},
+                      {"signUpURL": "https://houlihans.fbmta.com/x", "logoURL": None}]
+            self.assertEqual(logos.upgrade_logos(offers, f), 0)
+            self.assertEqual(offers[0]["logoURL"], "https://old/logo.png")
+            self.assertNotIn("fbmta.com", f.cache)    # mailing-list hosts aren't looked up
+
+
+if __name__ == "__main__":
+    unittest.main()
