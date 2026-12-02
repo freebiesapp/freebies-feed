@@ -147,6 +147,8 @@ class FixtureFetcher:
     freebie guy page      -> tfg_birthday.html
     """
 
+    offline = True
+
     def __init__(self, folder: Path):
         self.folder = Path(folder)
 
