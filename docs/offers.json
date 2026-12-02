@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T16:51:55Z",
+  "updatedAt": "2026-12-02T17:48:54Z",
   "offers": [
     {
       "id": "fs-spotify-2-month-free-trial",
@@ -10,7 +10,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.spotify.com/us/premium/",
       "isFeatured": true,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 1,
@@ -30,7 +30,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://music.amazon.com/",
       "isFeatured": true,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "logoURL": "https://freestuff.com/offer-logos/amazon-music.webp"
     },
@@ -43,7 +43,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.ynab.com/",
       "isFeatured": true,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 34,
@@ -62,7 +62,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.apple.com/apple-music/",
       "isFeatured": true,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 1,
@@ -71,7 +71,7 @@
       "priceAfterTrial": 11.99,
       "billingPeriod": "month",
       "eligibility": "New subscribers get 1 month free, then the individual plan is $11",
-      "logoURL": "https://freestuff.com/offer-logos/apple.webp"
+      "logoURL": "https://www.apple.com/apple-touch-icon.png"
     },
     {
       "id": "fs-audible-30-day-free-trial",
@@ -82,7 +82,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.audible.com/",
       "isFeatured": true,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
@@ -91,7 +91,7 @@
       "priceAfterTrial": 8.99,
       "billingPeriod": "month",
       "eligibility": "New members get a 30-day free trial with the same benefits as paying members, listening in the Audible app",
-      "logoURL": "https://freestuff.com/offer-logos/audible-30-day-free-trial.webp"
+      "logoURL": "https://m.media-amazon.com/images/G/01/seo/creative/Audible_Google_Favicon_192px.png"
     },
     {
       "id": "fs-deezer-1-month-free-trial",
@@ -102,7 +102,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.deezer.com/us/offers",
       "isFeatured": true,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 1,
@@ -110,7 +110,7 @@
       },
       "priceAfterTrial": 11.99,
       "billingPeriod": "month",
-      "logoURL": "https://freestuff.com/offer-logos/deezer-1-month-free-trial.webp"
+      "logoURL": "https://cdn-files.dzcdn.net/cache/images/common/favicon/favicon-240x240.bb3a6a29ad16a77f10cb.png"
     },
     {
       "id": "fs-dropbox-30-day-free-trial",
@@ -121,7 +121,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.dropbox.com/plans",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
@@ -138,7 +138,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://plus.espn.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 1,
@@ -155,13 +155,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.fastmail.com/pricing/us/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/fastmail-30-day-free-trial.webp"
+      "logoURL": "https://www.fastmail.com/apple-touch-icon.png?v=961604de"
     },
     {
       "id": "fs-iheartradio-30-day-free-trial",
@@ -172,13 +172,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.iheart.com/podcast/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/iheartradio-30-day-free-trial.webp"
+      "logoURL": "https://www.iheart.com/static/assets/apple-touch-icon.png"
     },
     {
       "id": "fs-lastpass-30-day-free-trial",
@@ -189,7 +189,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.lastpass.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
@@ -206,13 +206,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.microsoft.com/en-us/microsoft-365/try",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 1,
         "unit": "month"
       },
-      "logoURL": "https://freestuff.com/offer-logos/microsoft-365-1-month-free-trial.webp"
+      "logoURL": "https://www.microsoft.com/favicon.ico?v2"
     },
     {
       "id": "fs-peloton-30-day-free-trial",
@@ -223,7 +223,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.onepeloton.com/membership",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
@@ -231,7 +231,7 @@
       },
       "priceAfterTrial": 12.99,
       "billingPeriod": "month",
-      "logoURL": "https://freestuff.com/offer-logos/peloton.webp"
+      "logoURL": "https://www.onepeloton.com/images/apple-touch-icon-192.png"
     },
     {
       "id": "fs-salesforce-30-day-free-trial",
@@ -242,7 +242,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.salesforce.com/form/signup/freetrial-sales/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
@@ -259,7 +259,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.scribd.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
@@ -278,7 +278,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.strava.com/subscribe",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
@@ -297,7 +297,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.economist.com/subscribe?country=US",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 4,
@@ -314,13 +314,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.wired.com/v2/offers/wira01045",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 30,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/wired-30-day-free-trial.webp"
+      "logoURL": "https://www.wired.com/apple-touch-icon.png"
     },
     {
       "id": "fs-youtube-tv-21-day-free-trial",
@@ -331,13 +331,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://tv.youtube.com/welcome/?rd_rsn=lo",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 21,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/youtube-tv-21-day-free-trial.webp"
+      "logoURL": "https://www.youtube.com/s/desktop/a8e5e740/img/favicon_144x144.png"
     },
     {
       "id": "fs-1password-14-day-free-trial",
@@ -348,7 +348,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://1password.com/pricing/personal",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
@@ -356,7 +356,7 @@
       },
       "priceAfterTrial": 2.99,
       "billingPeriod": "month",
-      "logoURL": "https://freestuff.com/offer-logos/1password-14-day-free-trial.webp"
+      "logoURL": "https://www.1password.com/favicon/apple-touch-icon-v2.png"
     },
     {
       "id": "fs-bitwarden-14-day-free-trial-2",
@@ -367,13 +367,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://bitwarden.com/pricing/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/bitwarden-14-day-free-trial.webp"
+      "logoURL": "https://bitwarden.com/icons/icon-512x512.png"
     },
     {
       "id": "fs-close-14-day-free-trial-2",
@@ -384,13 +384,13 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://close.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/close-14-day-free-trial.webp"
+      "logoURL": "https://www.close.com/apple-touch-icon.png"
     },
     {
       "id": "fs-dashlane-14-day-free-trial",
@@ -401,7 +401,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.dashlane.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
@@ -418,7 +418,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://evernote.com/compare-plans",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
@@ -435,7 +435,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.intercom.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
@@ -452,7 +452,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.loom.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
@@ -469,13 +469,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://mailchimp.com/pricing/marketing/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/mailchimp-14-day-free-trial.webp"
+      "logoURL": "https://digitalasset.intuit.com/render/content/dam/intuit/mc-fe/en_us/images/mailchimp-favicons/apple-touch-icon.png"
     },
     {
       "id": "fs-miro-14-day-free-trial-2",
@@ -486,7 +486,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://miro.com/pricing/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
@@ -503,7 +503,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://monday.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
@@ -520,13 +520,13 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.squarespace.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/squarespace-14-day-free-trial.webp"
+      "logoURL": "https://media-www.sqspcdn.com/logos/apple-touch-icon-1024.png"
     },
     {
       "id": "fs-acorn-tv-acorn-tv-7-day-free-trial",
@@ -537,7 +537,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://acorn.tv/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
@@ -555,14 +555,14 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.amcplus.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
         "unit": "day"
       },
       "eligibility": "New users can try it free for 7 days",
-      "logoURL": "https://freestuff.com/offer-logos/manual-amcplus.webp"
+      "logoURL": "https://www.amcplus.com/apple-touch-icon.png"
     },
     {
       "id": "fs-britbox-britbox-7-day-free-trial",
@@ -573,14 +573,14 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.britbox.com/us/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
         "unit": "day"
       },
       "eligibility": "New users can start a 7-day free trial",
-      "logoURL": "https://freestuff.com/offer-logos/britbox-britbox-7-day-free-trial.webp"
+      "logoURL": "https://www.britbox.com/Content/img/favicon/apple-touch-icon-v2.png"
     },
     {
       "id": "fs-canva-canva-pro-free-trial",
@@ -591,7 +591,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.canva.com/pro/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "priceAfterTrial": 144.0,
       "billingPeriod": "year",
@@ -607,7 +607,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.coursera.org/courseraplus",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
@@ -616,7 +616,7 @@
       "priceAfterTrial": 59.0,
       "billingPeriod": "month",
       "eligibility": "New users can start a 7-day free trial on the Coursera Plus page",
-      "logoURL": "https://freestuff.com/offer-logos/coursera-plus-coursera-plus-7-day-free-trial.webp"
+      "logoURL": "https://d3njjcbhbojbot.cloudfront.net/web/images/favicons/favicon-v2-194x194.png"
     },
     {
       "id": "fs-crunch-free-crunch-fitness-gym-pass",
@@ -627,9 +627,9 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.crunch.com/free-trial",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
-      "logoURL": "https://freestuff.com/offer-logos/crunch-free-crunch-fitness-gym-pass.webp"
+      "logoURL": "https://www.crunch.com/favicon-196x196.png"
     },
     {
       "id": "fs-duolingo-duolingo-super-free-for-1-week",
@@ -640,7 +640,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.duolingo.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 1,
@@ -657,7 +657,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://eosfitness.com/free-pass",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "logoURL": "https://freestuff.com/offer-logos/manual-eos.webp"
     },
@@ -670,7 +670,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.fox.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 3,
@@ -679,7 +679,7 @@
       "priceAfterTrial": 19.99,
       "billingPeriod": "month",
       "eligibility": "New subscribers",
-      "logoURL": "https://freestuff.com/offer-logos/fox-one-fox-one-free-3-day-trial.webp"
+      "logoURL": "https://www.fox.com/apple-touch-icon.png"
     },
     {
       "id": "fs-fubo-fubo-free-trial",
@@ -690,12 +690,12 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.fubo.tv/welcome",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "priceAfterTrial": 88.99,
       "billingPeriod": "month",
       "eligibility": "New users can start a free trial and pay $0 today on Fubo's welcome page",
-      "logoURL": "https://freestuff.com/offer-logos/manual-fubo.webp"
+      "logoURL": "https://www.fubo.tv/apple-touch-icon.png"
     },
     {
       "id": "fs-golds-gym-free-trial-pass-at-golds-gym",
@@ -706,9 +706,9 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.goldsgym.com/free-pass/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
-      "logoURL": "https://freestuff.com/offer-logos/golds-gym-free-trial-pass-at-golds-gym.webp"
+      "logoURL": "https://res.cloudinary.com/ggus-dev/image/private/s--aiiYN1Zn--/c_auto,g_auto,w_192,h_192/v1/2405e908/logo.png.webp?_a=BAAAV6DQ"
     },
     {
       "id": "fs-headspace-headspace-free-trial",
@@ -719,7 +719,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.headspace.com/subscriptions",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "priceAfterTrial": 12.99,
       "billingPeriod": "month",
@@ -735,7 +735,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.instacart.com/instacart-plus",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
@@ -753,7 +753,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.amazon.com/kindle-dbs/hz/subscribe/ku",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "eligibility": "New members can sign up for a free trial on Amazon's page and read on a Kindle or the Kindle app",
       "logoURL": "https://freestuff.com/offer-logos/kindle-unlimited-kindle-unlimited-free-trial.webp"
@@ -767,7 +767,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.lafitness.com/Pages/freepass.aspx",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "logoURL": "https://freestuff.com/offer-logos/manual-lafitness.webp"
     },
@@ -780,7 +780,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://premium.linkedin.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "eligibility": "New users can start a free trial on the Premium page, and it is easy to cancel",
       "logoURL": "https://freestuff.com/offer-logos/linkedin-premium-linkedin-premium-free-trial.webp"
@@ -794,7 +794,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.orangetheory.com/en-us",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "logoURL": "https://freestuff.com/offer-logos/orangetheory-free-first-orangetheory-class.webp"
     },
@@ -807,7 +807,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.philo.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
@@ -816,7 +816,7 @@
       "priceAfterTrial": 25.0,
       "billingPeriod": "month",
       "eligibility": "New users",
-      "logoURL": "https://freestuff.com/offer-logos/philo-philo-7-day-free-trial.webp"
+      "logoURL": "https://prod-s.cdn-cf.philo.com/storage/images/maestro/web/favicon-152.png"
     },
     {
       "id": "fs-pure-barre-pure-barre-free-class",
@@ -827,9 +827,9 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.purebarre.com/free-class",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
-      "logoURL": "https://freestuff.com/offer-logos/manual-purebarre.webp"
+      "logoURL": "https://www.purebarre.com/hubfs/PureBarre_Social_ProfilePhoto_Small%20(3).png"
     },
     {
       "id": "fs-rosetta-stone-rosetta-stone-free-trial",
@@ -840,10 +840,10 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.rosettastone.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "eligibility": "New users can try it out for free on Rosetta Stone's site before choosing a membership",
-      "logoURL": "https://freestuff.com/offer-logos/rosetta-stone-rosetta-stone-free-trial.webp"
+      "logoURL": "https://www.rosettastone.com/rsassets/favicon.ico"
     },
     {
       "id": "fs-shipt-shipt-membership-14-day-free-trial-0-delivery-fees-on-35-orders",
@@ -854,7 +854,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.shipt.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 14,
@@ -863,7 +863,7 @@
       "priceAfterTrial": 10.99,
       "billingPeriod": "month",
       "eligibility": "New members",
-      "logoURL": "https://freestuff.com/offer-logos/manual-shipt.webp"
+      "logoURL": "https://www.shipt.com/icons/shipt-logo-512.png"
     },
     {
       "id": "fs-shudder-shudder-7-day-free-trial",
@@ -874,14 +874,14 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.shudder.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
         "unit": "day"
       },
       "eligibility": "New users can try it free for 7 days",
-      "logoURL": "https://freestuff.com/offer-logos/shudder-shudder-7-day-free-trial.webp"
+      "logoURL": "https://images.amcsvod.io/sh/favicon.png?w=196&auto=format,compress"
     },
     {
       "id": "fs-siriusxm-siriusxm-free-trial",
@@ -892,12 +892,12 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.siriusxm.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "priceAfterTrial": 5.0,
       "billingPeriod": "month",
       "eligibility": "New users can try SiriusXM for free in the car or in its app",
-      "logoURL": "https://freestuff.com/offer-logos/siriusxm-siriusxm-free-trial.webp"
+      "logoURL": "https://www.siriusxm.com/apple-touch-icon.png"
     },
     {
       "id": "fs-uber-one-uber-one-4-week-free-trial-0-delivery-fees-on-eligible-orders",
@@ -908,7 +908,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.uber.com/us/en/uber-one/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 4,
@@ -917,7 +917,7 @@
       "priceAfterTrial": 9.99,
       "billingPeriod": "month",
       "eligibility": "First-time members",
-      "logoURL": "https://freestuff.com/offer-logos/uber-one-uber-one-4-week-free-trial-0-delivery-fees-on-eligible-orders.webp"
+      "logoURL": "https://www.uber.com/_static/de0e97ed977ad313.png"
     },
     {
       "id": "fs-visible-visible-phone-service-free-for-15-days",
@@ -928,7 +928,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.visible.com/free-trial",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 15,
@@ -945,13 +945,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.adobe.com/acrobat/free-trial-download.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/adobe-7-day-free-trial.webp"
+      "logoURL": "https://www.adobe.com/apple-touch-icon.png"
     },
     {
       "id": "fs-gaia-7-day-free-trial",
@@ -962,7 +962,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.gaia.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
@@ -981,13 +981,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://krisp.ai/pricing/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/krisp-7-day-free-trial.webp"
+      "logoURL": "https://krisp.ai/wp-content/uploads/2023/12/cropped-favicon-1-192x192.png"
     },
     {
       "id": "fs-monarch-money-7-day-free-trial-2",
@@ -998,7 +998,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.monarch.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
@@ -1006,7 +1006,7 @@
       },
       "priceAfterTrial": 99.99,
       "billingPeriod": "year",
-      "logoURL": "https://freestuff.com/offer-logos/monarch-money-7-day-free-trial.webp"
+      "logoURL": "https://www.monarch.com/apple-touch-icon.png"
     },
     {
       "id": "fs-mubi-7-day-free-trial",
@@ -1017,13 +1017,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://mubi.com/en/us",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/mubi-7-day-free-trial.webp"
+      "logoURL": "https://www.mubi.com/apple-touch-icon.png?ver=2"
     },
     {
       "id": "fs-nintendo-switch-online-7-day-free-trial",
@@ -1034,7 +1034,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.nintendo.com/us/online/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
@@ -1042,7 +1042,7 @@
       },
       "priceAfterTrial": 19.99,
       "billingPeriod": "year",
-      "logoURL": "https://freestuff.com/offer-logos/nintendo-switch-online-7-day-free-trial.webp"
+      "logoURL": "https://assets.nintendo.com/image/upload/ncom/icons/fav-icons/apple-touch-icon.png"
     },
     {
       "id": "fs-otter-7-day-free-trial",
@@ -1053,7 +1053,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://otter.ai/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
@@ -1072,13 +1072,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.paramountplus.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/paramount-7-day-free-trial.webp"
+      "logoURL": "https://www.paramountplus.com/favicon.ico"
     },
     {
       "id": "fs-semrush-7-day-free-trial",
@@ -1089,13 +1089,13 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.semrush.com/pricing/seo-ai-search/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 7,
         "unit": "day"
       },
-      "logoURL": "https://freestuff.com/offer-logos/semrush-7-day-free-trial.webp"
+      "logoURL": "https://www.semrush.com/__static__/apple-touch-icon.fe16ae843d17.png"
     },
     {
       "id": "fs-hulu-3-day-free-trial",
@@ -1106,7 +1106,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.disneyplus.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 3,
@@ -1125,7 +1125,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.shopify.com/free-trial",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "FreeStuff",
       "duration": {
         "value": 3,
@@ -1133,7 +1133,7 @@
       },
       "priceAfterTrial": 1.0,
       "billingPeriod": "month",
-      "logoURL": "https://freestuff.com/offer-logos/shopify-3-day-free-trial.webp"
+      "logoURL": "https://shopify-assets.shopifycdn.com/b/shopify-brochure2-assets/c97c60ca19c64a8b5378d9f9e971f7bd.png"
     },
     {
       "id": "bday-99-restaurant-pub",
@@ -1144,9 +1144,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.99restaurants.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=99restaurants.com&sz=128"
+      "logoURL": "https://www.99restaurants.com/_nuxt/icons/icon_512x512.1a90cc.png"
     },
     {
       "id": "bday-abuelos",
@@ -1157,9 +1157,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.abuelos.com/join-our-mi-abuelos-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=abuelos.com&sz=128"
+      "logoURL": "https://abuelos.b-cdn.net/dbcwp/wp-content/uploads/2018/03/Abuelos-Favicon-500x500.png"
     },
     {
       "id": "bday-applebees",
@@ -1170,7 +1170,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.applebees.com/sign-up",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=applebees.com&sz=128"
     },
@@ -1183,9 +1183,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://arbys.com/get-deals",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=arbys.com&sz=128"
+      "logoURL": "https://www.arbys.com/brands/arbys/apple-touch-icon.png"
     },
     {
       "id": "bday-baja-fresh",
@@ -1196,7 +1196,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bajafresh.com/clubbaja/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 14,
@@ -1213,9 +1213,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bashas.com/bashas-birthday-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=bashas.com&sz=128"
+      "logoURL": "https://www.bashas.com/wp-content/uploads/2026/10/cropped-Bashas_Favicon-192x192.jpg"
     },
     {
       "id": "bday-bds-mongolian-grill",
@@ -1226,10 +1226,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bdsgrill.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=bdsgrill.com&sz=128"
+      "logoURL": "https://www.bdsgrill.com/apple-touch-icon.png"
     },
     {
       "id": "bday-benihana",
@@ -1240,9 +1240,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.benihana.com/birthdays/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=benihana.com&sz=128"
+      "logoURL": "https://www.benihana.com/wp-content/uploads/2024/11/cropped-favicon-192x192.png"
     },
     {
       "id": "bday-big-als-steaks",
@@ -1253,7 +1253,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bigalssteaks.com/index.php/about/free-birthday-cheesesteak",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=bigalssteaks.com&sz=128"
     },
@@ -1266,9 +1266,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bigboy.com/email-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=bigboy.com&sz=128"
+      "logoURL": "https://www.bigboy.com/icon.png?icon.0k9kp05-7-c__.png"
     },
     {
       "id": "bday-bjs-restaurants",
@@ -1279,9 +1279,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bjsrestaurants.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=bjsrestaurants.com&sz=128"
+      "logoURL": "https://www.bjsrestaurants.com/apple-touch-icon.png"
     },
     {
       "id": "bday-black-angus-steakhouse",
@@ -1292,7 +1292,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.blackangus.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=blackangus.com&sz=128"
     },
@@ -1305,9 +1305,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://blackbeardiner.com/clubs/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=blackbeardiner.com&sz=128"
+      "logoURL": "https://blackbeardiner.com/wp-content/uploads/2024/06/favicon-300x300.png"
     },
     {
       "id": "bday-boiling-point",
@@ -1318,7 +1318,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bpgroupusa.com/app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=bpgroupusa.com&sz=128"
     },
@@ -1331,9 +1331,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bostons.com/my-rewards/index.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=bostons.com&sz=128"
+      "logoURL": "https://bostons.imgix.net/favicon.png?fm=png&q=50&w=192&h=192"
     },
     {
       "id": "bday-brueggers-bagels",
@@ -1344,10 +1344,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.brueggers.com/rewards-program/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=brueggers.com&sz=128"
+      "logoURL": "https://www.brueggers.com/wp-content/uploads/2024/04/cropped-Brueggers-favicon-300x300.webp"
     },
     {
       "id": "bday-buca-di-beppo",
@@ -1358,9 +1358,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://dineatbuca.com/eclub/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=dineatbuca.com&sz=128"
+      "logoURL": "https://dineatbuca.com/wp-content/uploads/2026/07/cropped-buca-favicon-192x192.png"
     },
     {
       "id": "bday-buffalo-wild-wings",
@@ -1371,14 +1371,14 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.buffalowildwings.com/en/buffalo-circle/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 2,
         "unit": "week"
       },
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=buffalowildwings.com&sz=128"
+      "logoURL": "https://www.buffalowildwings.com/brands/bww/apple-touch-icon.png"
     },
     {
       "id": "bday-burger-king",
@@ -1389,7 +1389,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bk.com/royalperksterms",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=bk.com&sz=128"
@@ -1403,7 +1403,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cpk.com/sign-up",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=cpk.com&sz=128"
     },
@@ -1416,7 +1416,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.carrabbas.com/offers",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=carrabbas.com&sz=128"
     },
@@ -1429,7 +1429,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://cava.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.google.com/s2/favicons?domain=cava.com&sz=128"
@@ -1443,7 +1443,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chevys.com/loyalty-program/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=chevys.com&sz=128"
     },
@@ -1456,10 +1456,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://one.chick-fil-a.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
-      "logoURL": "https://www.google.com/s2/favicons?domain=chick-fil-a.com&sz=128"
+      "logoURL": "https://www.chick-fil-a.com/wp-content/themes/cfa/favicon/apple-touch-icon.png"
     },
     {
       "id": "bday-chicken-salad-chick",
@@ -1470,9 +1470,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chickensaladchick.com/download-our-app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=chickensaladchick.com&sz=128"
+      "logoURL": "https://www.chickensaladchick.com/_nuxt/icons/icon_512x512.1d6081.png"
     },
     {
       "id": "bday-chilis",
@@ -1483,7 +1483,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chilis.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=chilis.com&sz=128"
     },
@@ -1496,9 +1496,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chipotle.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=chipotle.com&sz=128"
+      "logoURL": "https://www.chipotle.com/etc.clientlibs/cmgaemacs/clientlibs/clientlib-base/resources/icon-192x192.png"
     },
     {
       "id": "bday-cousins-subs",
@@ -1509,7 +1509,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cousinssubs.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=cousinssubs.com&sz=128"
@@ -1523,7 +1523,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.crackerbarrel.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=crackerbarrel.com&sz=128"
@@ -1537,7 +1537,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://deltaco.com/delyeahrewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=deltaco.com&sz=128"
@@ -1551,7 +1551,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dennys.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=dennys.com&sz=128"
     },
@@ -1564,9 +1564,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://earlofsandwichusa.com/eclub/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=earlofsandwichusa.com&sz=128"
+      "logoURL": "https://earlofsandwichusa.com/wp-content/uploads/2026/10/eos-favicon-512x512-transparent-head-only-dark-300x300.webp"
     },
     {
       "id": "bday-east-coast-wings-grill",
@@ -1577,7 +1577,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://eastcoastwings.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=eastcoastwings.com&sz=128"
     },
@@ -1590,10 +1590,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.einsteinbros.com/shmear-society-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=einsteinbros.com&sz=128"
+      "logoURL": "https://www.einsteinbros.com/apple-touch-icon.png"
     },
     {
       "id": "bday-el-chico",
@@ -1604,9 +1604,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.elchico.com/join-the-e-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=elchico.com&sz=128"
+      "logoURL": "https://www.elchico.com/wp-content/uploads/2019/11/Elchico-logo.png"
     },
     {
       "id": "bday-el-pollo-loco",
@@ -1617,7 +1617,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.elpolloloco.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.google.com/s2/favicons?domain=elpolloloco.com&sz=128"
@@ -1631,7 +1631,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.famousdaves.com/email-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=famousdaves.com&sz=128"
     },
@@ -1644,10 +1644,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://fazolis.com/rewards-terms/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=fazolis.com&sz=128"
+      "logoURL": "https://fazolis.com/wp-content/uploads/sites/8/2024/02/favicon-5.png"
     },
     {
       "id": "bday-firehouse-subs",
@@ -1658,7 +1658,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.firehousesubs.com/firehouse-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=firehousesubs.com&sz=128"
@@ -1672,10 +1672,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://firstwatch.com/update-preferences",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=firstwatch.com&sz=128"
+      "logoURL": "https://firstwatch.com/wp-content/themes/firstwatch/assets/images/apple-touch-icon-precomposed.png"
     },
     {
       "id": "bday-grimaldis-pizzeria",
@@ -1686,10 +1686,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.grimaldispizzeria.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase · Purchase required online",
-      "logoURL": "https://www.google.com/s2/favicons?domain=grimaldispizzeria.com&sz=128"
+      "logoURL": "https://grimaldispizzeria.b-cdn.net/dbcwp/wp-content/uploads/2022/07/Grimaldis-Favicon-500x500-1-300x300.png"
     },
     {
       "id": "bday-hardees",
@@ -1700,10 +1700,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.hardees.com/myrewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=hardees.com&sz=128"
+      "logoURL": "https://www.hardees.com/images/favicon.png"
     },
     {
       "id": "bday-hooters",
@@ -1714,9 +1714,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.hooters.com/about/app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=hooters.com&sz=128"
+      "logoURL": "https://www.hooters.com/assets/images/favicons/apple-touch-icon-152x152.png"
     },
     {
       "id": "bday-houlihans",
@@ -1727,7 +1727,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://houlihans.fbmta.com/members/UpdateProfile.aspx?Action=Subscribe&_Theme=23622320365",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy"
     },
     {
@@ -1739,7 +1739,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ihop.com/en/rewards/free-birthday-pancake",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=ihop.com&sz=128"
     },
@@ -1752,10 +1752,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ikessandwich.com/terms-of-use/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
-      "logoURL": "https://www.google.com/s2/favicons?domain=ikessandwich.com&sz=128"
+      "logoURL": "https://ikessandwich.b-cdn.net/dbcwp/wp-content/uploads/2021/03/ike-favicon-500x500-1-300x300.png"
     },
     {
       "id": "bday-jack-in-the-box",
@@ -1766,9 +1766,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jackinthebox.com/app",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=jackinthebox.com&sz=128"
+      "logoURL": "https://www.jackinthebox.com/icon.png"
     },
     {
       "id": "bday-jersey-mikes",
@@ -1779,7 +1779,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jerseymikes.com/account/overview",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=jerseymikes.com&sz=128"
@@ -1793,9 +1793,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jimmyjohns.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=jimmyjohns.com&sz=128"
+      "logoURL": "https://www.jimmyjohns.com/icons/logo.png"
     },
     {
       "id": "bday-logans-roadhouse",
@@ -1806,9 +1806,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://logansroadhouse.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=logansroadhouse.com&sz=128"
+      "logoURL": "https://logansroadhouse.com/wp-content/themes/sassapress/assets/images/menu/flame-red.png"
     },
     {
       "id": "bday-macaroni-grill",
@@ -1819,7 +1819,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.macaronigrill.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=macaronigrill.com&sz=128"
@@ -1833,7 +1833,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.maggianos.com/e-club/?Action=Subscribe&Inputsource=W",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=maggianos.com&sz=128"
     },
@@ -1846,7 +1846,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.mcalistersdeli.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=mcalistersdeli.com&sz=128"
     },
@@ -1859,7 +1859,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.mcdonalds.com/us/en-us/mymcdonalds.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=mcdonalds.com&sz=128"
     },
@@ -1872,7 +1872,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://assets.fbmta.com/clt/mimis/lp/join/2019/5/mimis.asp",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy"
     },
     {
@@ -1884,7 +1884,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.moes.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=moes.com&sz=128"
     },
@@ -1897,10 +1897,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.noodles.com/noodlegram/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
-      "logoURL": "https://www.google.com/s2/favicons?domain=noodles.com&sz=128"
+      "logoURL": "https://www.noodles.com/themes/custom/noodles/favicon/apple-touch-icon.png"
     },
     {
       "id": "bday-not-your-average-joes",
@@ -1911,7 +1911,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.notyouraveragejoes.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.google.com/s2/favicons?domain=notyouraveragejoes.com&sz=128"
@@ -1925,9 +1925,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://oldchicago.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=oldchicago.com&sz=128"
+      "logoURL": "https://oldchicago.com/wp-content/uploads/2021/04/cropped-favicon-192x192.png"
     },
     {
       "id": "bday-olive-garden",
@@ -1938,7 +1938,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.olivegarden.com/customer-service/joineclub-step1",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=olivegarden.com&sz=128"
     },
@@ -1951,7 +1951,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.outback.com/offers",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=outback.com&sz=128"
     },
@@ -1964,9 +1964,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.pfchangs.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=pfchangs.com&sz=128"
+      "logoURL": "https://www.pfchangs.com/assets/icons/apple-touch-icon.png"
     },
     {
       "id": "bday-panda-express",
@@ -1977,7 +1977,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.pandaexpress.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=pandaexpress.com&sz=128"
     },
@@ -1990,7 +1990,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.papajohns.com/contact-us/frequently-asked-papa-rewards-birthday-questions.html#:~:text=The%20Birthday%20Reward%20is%20an,at%20participating%20U.S.%20restaurants%20only.",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 14,
@@ -2008,7 +2008,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.papamurphys.com/myslice-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=papamurphys.com&sz=128"
     },
@@ -2021,9 +2021,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.peiwei.com/pei-wei-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=peiwei.com&sz=128"
+      "logoURL": "https://www.peiwei.com/wp-content/uploads/cropped-favicon-201x201.png"
     },
     {
       "id": "bday-perkins",
@@ -2034,7 +2034,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.perkinsrestaurants.com/account/signup/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=perkinsrestaurants.com&sz=128"
     },
@@ -2047,10 +2047,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://pitapitusa.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=pitapitusa.com&sz=128"
+      "logoURL": "https://www.pitapitusa.com/favicon.ico?favicon.0b3bf435.ico"
     },
     {
       "id": "bday-pizza-hut",
@@ -2061,7 +2061,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.pizzahut.com/index.php#/hutrewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=pizzahut.com&sz=128"
     },
@@ -2074,7 +2074,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.popeyes.com/rewards/details",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=popeyes.com&sz=128"
     },
@@ -2087,10 +2087,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.potbelly.com/perks",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
-      "logoURL": "https://www.google.com/s2/favicons?domain=potbelly.com&sz=128"
+      "logoURL": "https://www.potbelly.com/apple-touch-icon.png"
     },
     {
       "id": "bday-qdoba",
@@ -2101,7 +2101,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.qdoba.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.google.com/s2/favicons?domain=qdoba.com&sz=128"
@@ -2115,10 +2115,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.quiznos.com/loyalty/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=quiznos.com&sz=128"
+      "logoURL": "https://cdn-ilamobn.nitrocdn.com/IrJGhmsYCvvCAkPUjGXBOnlJrsinLlpt/assets/images/optimized/rev-a222ca3/www.quiznos.com/wp-content/themes/quiznos-2021/assets/img/icons/apple-touch-icon.png"
     },
     {
       "id": "bday-rainforest-cafe",
@@ -2129,7 +2129,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.rainforestcafe.com/event/join-landry-select-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Paid membership required",
       "logoURL": "https://www.google.com/s2/favicons?domain=rainforestcafe.com&sz=128"
@@ -2143,7 +2143,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.redlobster.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=redlobster.com&sz=128"
     },
@@ -2156,10 +2156,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.redrobin.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required · Needs a previous purchase",
-      "logoURL": "https://www.google.com/s2/favicons?domain=redrobin.com&sz=128"
+      "logoURL": "https://www.redrobin.com/themes/custom/redrobin/favicon/apple-touch-icon.png"
     },
     {
       "id": "bday-rodizio-grill",
@@ -2170,10 +2170,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.rodiziogrill.com/club-rodizio.aspx",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=rodiziogrill.com&sz=128"
+      "logoURL": "https://www.rodiziogrill.com/files/templates/1490/android-chrome-192x192.png"
     },
     {
       "id": "bday-rubios",
@@ -2184,10 +2184,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://rubios.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=rubios.com&sz=128"
+      "logoURL": "https://rubios.com/wp-content/uploads/2022/12/favicon.png"
     },
     {
       "id": "bday-ruby-tuesday",
@@ -2198,7 +2198,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.rubytuesday.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=rubytuesday.com&sz=128"
     },
@@ -2211,7 +2211,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.schlotzskys.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=schlotzskys.com&sz=128"
@@ -2225,10 +2225,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://slimchickens.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=slimchickens.com&sz=128"
+      "logoURL": "https://www.slimchickens.com/apple-touch-icon.png"
     },
     {
       "id": "bday-sonnys-bbq",
@@ -2239,10 +2239,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.sonnysbbq.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
-      "logoURL": "https://www.google.com/s2/favicons?domain=sonnysbbq.com&sz=128"
+      "logoURL": "https://www.sonnysbbq.com/_nuxt/icons/icon_512x512.d1d547.png"
     },
     {
       "id": "bday-spaghetti-warehouse",
@@ -2253,9 +2253,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.meatballs.com/join-our-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=meatballs.com&sz=128"
+      "logoURL": "https://www.meatballs.com/wp-content/themes/meatballs/assets/icons/favicon-196x196.png"
     },
     {
       "id": "bday-subway",
@@ -2266,7 +2266,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.subway.com/en-us/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=subway.com&sz=128"
     },
@@ -2279,9 +2279,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tacocabana.com/my-tc/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=tacocabana.com&sz=128"
+      "logoURL": "https://www.tacocabana.com/wp-content/uploads/2022/04/cropped-TC-Logo_Knockout_favicon_512x512-2-192x192.jpg"
     },
     {
       "id": "bday-texas-roadhouse",
@@ -2292,10 +2292,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.texasroadhouse.com/vip-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=texasroadhouse.com&sz=128"
+      "logoURL": "https://www.texasroadhouse.com/themes/texasroadhouse/favicon/apple-touch-icon.png"
     },
     {
       "id": "bday-tgi-fridays",
@@ -2306,10 +2306,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://tgifridays.com/loyalty/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=tgifridays.com&sz=128"
+      "logoURL": "https://sp-ao.shortpixel.ai/client/to_auto,q_lossless,ret_img,w_192,h_192/https://tgifridays.com/wp-content/uploads/2022/01/cropped-favicon-192x192.png"
     },
     {
       "id": "bday-the-melting-pot",
@@ -2320,9 +2320,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.meltingpot.com/club-fondue.aspx",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=meltingpot.com&sz=128"
+      "logoURL": "https://www.meltingpot.com/files/templates/1231/android-icon-192x192.png"
     },
     {
       "id": "bday-tijuana-flats",
@@ -2333,9 +2333,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tijuanaflats.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=tijuanaflats.com&sz=128"
+      "logoURL": "https://www.tijuanaflats.com/apple-touch-icon.png"
     },
     {
       "id": "bday-tucanos",
@@ -2346,7 +2346,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tucanos.com/club-tucanos",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=tucanos.com&sz=128"
@@ -2360,9 +2360,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://wafflehouse.com/regulars-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=wafflehouse.com&sz=128"
+      "logoURL": "https://www.wafflehouse.com/wp-content/uploads/2026/06/WaffleHouseCircleLOGO_WhiteKeyLine-for-Site.png"
     },
     {
       "id": "bday-whataburger",
@@ -2373,9 +2373,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://whataburger.com/home/signup",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=whataburger.com&sz=128"
+      "logoURL": "https://www.whataburger.com/assets/images/favIcons/apple-touch-icon.png"
     },
     {
       "id": "bday-which-wich",
@@ -2386,14 +2386,14 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.whichwich.com/vibe-club-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 7,
         "unit": "day"
       },
       "eligibility": "Needs a previous purchase",
-      "logoURL": "https://www.google.com/s2/favicons?domain=whichwich.com&sz=128"
+      "logoURL": "https://whichwich.com/wp-content/uploads/which-wich-icon-yellow-1.webp"
     },
     {
       "id": "bday-wienerschnitzel",
@@ -2404,9 +2404,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.wienerschnitzel.com/specials/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=wienerschnitzel.com&sz=128"
+      "logoURL": "https://www.wienerschnitzel.com/wp-content/uploads/2026/05/logo.png"
     },
     {
       "id": "bday-wingstop",
@@ -2417,9 +2417,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.wingstop.com/email-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=wingstop.com&sz=128"
+      "logoURL": "https://www.wingstop.com/assets/images/wingstop_logo.ico"
     },
     {
       "id": "bday-zaxbys",
@@ -2430,7 +2430,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.zaxbys.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=zaxbys.com&sz=128"
     },
@@ -2443,7 +2443,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://7brew.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 1,
@@ -2460,7 +2460,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.awrestaurants.com/deals",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=awrestaurants.com&sz=128"
     },
@@ -2473,13 +2473,13 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://feedback.biggby.com/support/solutions/articles/66000484652-free-birthday-drink",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 30,
         "unit": "day"
       },
-      "logoURL": "https://www.google.com/s2/favicons?domain=biggby.com&sz=128"
+      "logoURL": "https://biggby.com/wp-content/uploads/2025/08/biggby-favicon-300x300.webp"
     },
     {
       "id": "bday-caribou-coffee",
@@ -2490,7 +2490,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cariboucoffee.com/caribou-perks/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 7,
@@ -2508,7 +2508,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cinnabon.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=cinnabon.com&sz=128"
     },
@@ -2521,9 +2521,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dunkindonuts.com/en/dunkinrewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=dunkindonuts.com&sz=128"
+      "logoURL": "https://www.dunkindonuts.com/brands/dun/apple-touch-icon.png"
     },
     {
       "id": "bday-dunn-brothers-coffee",
@@ -2534,9 +2534,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://dunnbrothers.com/rewards-app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=dunnbrothers.com&sz=128"
+      "logoURL": "https://dunnbrothers.com/wp-content/uploads/2017/07/cropped-favicon-192x192.png"
     },
     {
       "id": "bday-dutch-bros",
@@ -2547,13 +2547,13 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dutchbros.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 30,
         "unit": "day"
       },
-      "logoURL": "https://www.google.com/s2/favicons?domain=dutchbros.com&sz=128"
+      "logoURL": "https://www.dutchbros.com/favicon/apple-touch-icon.png"
     },
     {
       "id": "bday-hteao",
@@ -2564,9 +2564,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://hteao.com/app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=hteao.com&sz=128"
+      "logoURL": "https://hteao.com/wp-content/uploads/2024/08/HTeaO-CupIcon-01-300x300.webp"
     },
     {
       "id": "bday-jamba-juice",
@@ -2577,7 +2577,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jamba.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=jamba.com&sz=128"
@@ -2591,7 +2591,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://orangejulius.com/en-us/julius-league/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=orangejulius.com&sz=128"
@@ -2605,14 +2605,14 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.peets.com/pages/peetnik-rewards-terms-and-conditions",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 14,
         "unit": "day"
       },
       "eligibility": "Needs a previous purchase",
-      "logoURL": "https://www.google.com/s2/favicons?domain=peets.com&sz=128"
+      "logoURL": "https://www.peets.com/cdn/shop/t/724/assets/apple-touch-icon.png?v=168228405526467050781796157902"
     },
     {
       "id": "bday-planet-smoothie",
@@ -2623,7 +2623,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.planetsmoothie.com/vip/index.php",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=planetsmoothie.com&sz=128"
     },
@@ -2636,7 +2636,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.raisingcanes.com/caniac-club-rules/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=raisingcanes.com&sz=128"
     },
@@ -2649,7 +2649,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.scooterscoffee.com/mobileapp/faqs",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier · Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=scooterscoffee.com&sz=128"
@@ -2663,13 +2663,13 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://shakeshack.com/personalized-offers",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 30,
         "unit": "day"
       },
-      "logoURL": "https://www.google.com/s2/favicons?domain=shakeshack.com&sz=128"
+      "logoURL": "https://www.shakeshack.com/themes/custom/shake_shack/favicons/favicon.ico"
     },
     {
       "id": "bday-smashburger",
@@ -2680,9 +2680,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://smashburger.com/smashrewards-terms-conditions",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=smashburger.com&sz=128"
+      "logoURL": "https://www.smashburger.com/favicon-512.png"
     },
     {
       "id": "bday-smoothie-king",
@@ -2693,7 +2693,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.smoothieking.com/healthy-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.google.com/s2/favicons?domain=smoothieking.com&sz=128"
@@ -2707,10 +2707,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.sonicdrivein.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=sonicdrivein.com&sz=128"
+      "logoURL": "https://www.sonicdrivein.com/brands/sdi/apple-touch-icon.png"
     },
     {
       "id": "bday-starbucks",
@@ -2721,10 +2721,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.starbucks.com/terms/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
-      "logoURL": "https://www.google.com/s2/favicons?domain=starbucks.com&sz=128"
+      "logoURL": "https://www.starbucks.com/apple-touch-icon.png"
     },
     {
       "id": "bday-steak-n-shake",
@@ -2735,7 +2735,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.steaknshake.com/rewards/?id=1",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=steaknshake.com&sz=128"
     },
@@ -2748,7 +2748,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tacobell.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=tacobell.com&sz=128"
     },
@@ -2761,7 +2761,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tropicalsmoothiecafe.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=tropicalsmoothiecafe.com&sz=128"
     },
@@ -2774,7 +2774,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.auntieannes.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=auntieannes.com&sz=128"
@@ -2788,9 +2788,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.baskinrobbins.com/en/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=baskinrobbins.com&sz=128"
+      "logoURL": "https://www.baskinrobbins.com/etc/designs/br/favicons/apple-touch-icon.png"
     },
     {
       "id": "bday-ben-jerry-s",
@@ -2801,7 +2801,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.benjerry.com/scoop-shops/flavor-fanatics",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=benjerry.com&sz=128"
     },
@@ -2814,10 +2814,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.thecheesecakefactory.com/connect/questions",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=thecheesecakefactory.com&sz=128"
+      "logoURL": "https://www.thecheesecakefactory.com/themes/custom/cake/favicon/apple-touch-icon.png"
     },
     {
       "id": "bday-cold-stone-creamery",
@@ -2828,7 +2828,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.coldstonecreamery.com/mycsc/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=coldstonecreamery.com&sz=128"
     },
@@ -2841,9 +2841,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://cornerbakerycafe.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=cornerbakerycafe.com&sz=128"
+      "logoURL": "https://cornerbakerycafe.com/wp-content/uploads/2025/07/cropped-favicon-192x192.png"
     },
     {
       "id": "bday-crumbl",
@@ -2854,10 +2854,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://crumblcookies.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
-      "logoURL": "https://www.google.com/s2/favicons?domain=crumblcookies.com&sz=128"
+      "logoURL": "https://www.crumblcookies.com/favicons/apple-touch-icon.png"
     },
     {
       "id": "bday-culver-s",
@@ -2868,7 +2868,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.culvers.com/my-culvers",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=culvers.com&sz=128"
@@ -2882,9 +2882,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dairyqueen.com/us-en/Blizzard-Fan-Club/?localechange=1&",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=dairyqueen.com&sz=128"
+      "logoURL": "https://dairyqueen-prod.dotcdn.io/application/images/favicons/favicon-196x196.png"
     },
     {
       "id": "bday-dippin-dots",
@@ -2895,7 +2895,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dippindots.com/dotcrazy/signup/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=dippindots.com&sz=128"
     },
@@ -2908,7 +2908,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ediblearrangements.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=ediblearrangements.com&sz=128"
@@ -2922,9 +2922,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.freddys.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=freddys.com&sz=128"
+      "logoURL": "https://www.freddys.com/themes/custom/freddys/favicon/android-icon-192x192.png"
     },
     {
       "id": "bday-friendly-s",
@@ -2935,9 +2935,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://friendlys.com/club-fun/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=friendlys.com&sz=128"
+      "logoURL": "https://friendlys.com/wp-content/uploads/2022/07/cropped-ms-icon-310x310-1-192x192.png"
     },
     {
       "id": "bday-great-american-cookies",
@@ -2948,9 +2948,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.greatamericancookies.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=greatamericancookies.com&sz=128"
+      "logoURL": "https://www.greatamericancookies.com/wp-content/uploads/sites/2/2022/07/favicon-gac.png"
     },
     {
       "id": "bday-insomnia-cookies",
@@ -2961,9 +2961,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://insomniacookies.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=insomniacookies.com&sz=128"
+      "logoURL": "https://www.insomniacookies.com/apple-touch-icon.png"
     },
     {
       "id": "bday-jasons-deli",
@@ -2974,13 +2974,13 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jasonsdeli.com/faq/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 30,
         "unit": "day"
       },
-      "logoURL": "https://www.google.com/s2/favicons?domain=jasonsdeli.com&sz=128"
+      "logoURL": "https://www.jasonsdeli.com/_nuxt/icons/icon_512x512.a23c9e.png"
     },
     {
       "id": "bday-krispy-kreme",
@@ -2991,7 +2991,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.krispykreme.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=krispykreme.com&sz=128"
@@ -3005,9 +3005,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://lamadeleine.com/bonjour-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=lamadeleine.com&sz=128"
+      "logoURL": "https://lamadeleine.com/wp-content/uploads/2026/06/unnamed-300x300.png"
     },
     {
       "id": "bday-marble-slab-maggie-moo-s",
@@ -3018,9 +3018,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.marbleslab.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=marbleslab.com&sz=128"
+      "logoURL": "https://www.marbleslab.com/wp-content/uploads/2022/07/cropped-cropped-favicon-192x192.webp"
     },
     {
       "id": "bday-menchie-s",
@@ -3031,7 +3031,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://registrationinfo.net/menchies",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy"
     },
     {
@@ -3043,9 +3043,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://newks.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=newks.com&sz=128"
+      "logoURL": "https://www.newks.com/_nuxt/icons/icon_512x512.2d27c4.png"
     },
     {
       "id": "bday-nothing-bundt-cakes",
@@ -3056,9 +3056,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.nothingbundtcakes.com/bundtastic-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=nothingbundtcakes.com&sz=128"
+      "logoURL": "https://www.nothingbundtcakes.com/apple-touch-icon.png"
     },
     {
       "id": "bday-orange-leaf",
@@ -3069,7 +3069,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.orangeleafyogurt.com/rewards-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=orangeleafyogurt.com&sz=128"
     },
@@ -3082,9 +3082,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.panerabread.com/en-us/mypanera/meet-mypanera.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=panerabread.com&sz=128"
+      "logoURL": "https://www.panerabread.com/apple-touch-icon.png"
     },
     {
       "id": "bday-portillo-s",
@@ -3095,9 +3095,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.portillos.com/perks/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=portillos.com&sz=128"
+      "logoURL": "https://www.portillos.com/cms/images/favicon/apple-touch-icon.png"
     },
     {
       "id": "bday-publix",
@@ -3108,9 +3108,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.publix.com/myaccount/register?nav=header",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=publix.com&sz=128"
+      "logoURL": "https://images.publixcdn.com/cms/images/publix/favicons/publix196.png"
     },
     {
       "id": "bday-rita-s-ice",
@@ -3121,7 +3121,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ritasice.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=ritasice.com&sz=128"
     },
@@ -3134,7 +3134,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://sprinkles.com/perks",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.google.com/s2/favicons?domain=sprinkles.com&sz=128"
@@ -3148,7 +3148,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tcby.com/froyo-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=tcby.com&sz=128"
     },
@@ -3161,10 +3161,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.wendys.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=wendys.com&sz=128"
+      "logoURL": "https://www.wendys.com/themes/custom/wendys_main/favicons/favicon-194x194.png"
     },
     {
       "id": "bday-wetzels-pretzels",
@@ -3175,7 +3175,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.wetzels.com/rewardsfaq",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=wetzels.com&sz=128"
     },
@@ -3188,9 +3188,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.yogurtland.com/realrewards/details/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=yogurtland.com&sz=128"
+      "logoURL": "https://www.yogurtland.com/img/apple-touch-icon.png"
     },
     {
       "id": "bday-aveda",
@@ -3201,7 +3201,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.aveda.com/birthday",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=aveda.com&sz=128"
@@ -3215,7 +3215,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bareminerals.com/pages/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=bareminerals.com&sz=128"
     },
@@ -3228,7 +3228,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bathandbodyworks.com/loyalty-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 30,
@@ -3246,10 +3246,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.benefitcosmetics.com/en-us/loyalty.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
-      "logoURL": "https://www.google.com/s2/favicons?domain=benefitcosmetics.com&sz=128"
+      "logoURL": "https://www.benefitcosmetics.com/on/demandware.static/Sites-benco-us-Site/-/default/dw6db58ab4/images/favicons/favicon-192x192.png"
     },
     {
       "id": "bday-bluemercury",
@@ -3260,7 +3260,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://bluemercury.com/pages/bluerewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=bluemercury.com&sz=128"
     },
@@ -3273,7 +3273,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://us.diptyqueparis.com/en-us/pages/diptyque-and-you",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=diptyqueparis.com&sz=128"
@@ -3287,7 +3287,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.sephora.com/beauty/birthday-gift",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required online",
       "logoURL": "https://www.google.com/s2/favicons?domain=sephora.com&sz=128"
@@ -3301,7 +3301,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.smashbox.com/account/loyalty/join.tmpl",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=smashbox.com&sz=128"
@@ -3315,10 +3315,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ulta.com/rewards/birthday-gift",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required online",
-      "logoURL": "https://www.google.com/s2/favicons?domain=ulta.com&sz=128"
+      "logoURL": "https://www.ulta.com/favicon.ico"
     },
     {
       "id": "bday-academy",
@@ -3329,9 +3329,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.academy.com/shop/LogonForm",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=academy.com&sz=128"
+      "logoURL": "https://www.academy.com/static-assets/prod1central_component_registry_vol/assets/icons/favicon/favicon-144.png?v=3"
     },
     {
       "id": "bday-ace-hardware",
@@ -3342,7 +3342,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.acehardware.com/acerewards/index.jsp",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=acehardware.com&sz=128"
     },
@@ -3355,10 +3355,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.aloyoga.com/pages/access",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=aloyoga.com&sz=128"
+      "logoURL": "https://www.aloyoga.com/cdn/shop/t/5592/assets/android-icon-192x192.png?v=27760092443048076461795195320"
     },
     {
       "id": "bday-american-eagle",
@@ -3369,9 +3369,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ae.com/us/en/myaccount/real-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=ae.com&sz=128"
+      "logoURL": "https://www.ae.com/agwa-ugp-assets/apple-touch-icon.png"
     },
     {
       "id": "bday-anthropologie",
@@ -3382,7 +3382,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.anthropologie.com/help/anthro-loyalty",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=anthropologie.com&sz=128"
     },
@@ -3395,7 +3395,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://bananarepublic.gap.com/customerService/info.do?cid=1098875&sitecode=BRSSUNIFTD&mlink=55298%2C28882930%2Cfooter_ILP_explore_benefits",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=gap.com&sz=128"
     },
@@ -3408,10 +3408,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.barnesandnoble.com/membership/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Paid membership required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=barnesandnoble.com&sz=128"
+      "logoURL": "https://cdn.shopify.com/s/files/1/0674/5433/7265/files/global_bn-icon-192_a5a25a4d-f296-444e-ad67-a523f1ccc063.png?v=1793724056"
     },
     {
       "id": "bday-columbia",
@@ -3422,7 +3422,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.columbia.com/rewardsprogram",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=columbia.com&sz=128"
     },
@@ -3435,7 +3435,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cvs.com/extracare/landing.jsp",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 7,
@@ -3452,10 +3452,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dsw.com/vip",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase · Reward varies by membership tier",
-      "logoURL": "https://www.google.com/s2/favicons?domain=dsw.com&sz=128"
+      "logoURL": "https://www.dsw.com/apple-touch-icon.e876b0ad88.png"
     },
     {
       "id": "bday-famous-footwear",
@@ -3466,7 +3466,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.famousfootwear.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.google.com/s2/favicons?domain=famousfootwear.com&sz=128"
@@ -3480,7 +3480,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.hottopic.com/customer-service/hot-topic-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=hottopic.com&sz=128"
     },
@@ -3493,10 +3493,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ikea.com/us/en/ikea-family/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=ikea.com&sz=128"
+      "logoURL": "https://www.ikea.com/apple-touch-icon.png"
     },
     {
       "id": "bday-jcpenney",
@@ -3507,7 +3507,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jcpenney.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Eligibility requirements apply",
       "logoURL": "https://www.google.com/s2/favicons?domain=jcpenney.com&sz=128"
@@ -3521,9 +3521,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.kendrascott.com/birthday-signup.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=kendrascott.com&sz=128"
+      "logoURL": "https://www.kendrascott.com/mobify/bundle/2552/static/img/global/ks-apple-touch-icon.png"
     },
     {
       "id": "bday-kohl-s",
@@ -3534,7 +3534,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.kohls.com/feature/rewards.jsp",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=kohls.com&sz=128"
@@ -3548,7 +3548,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.macys.com/customer-service/articles/macys-star-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.google.com/s2/favicons?domain=macys.com&sz=128"
@@ -3562,9 +3562,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.madewell.com/c/madewell-insider-faq/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=madewell.com&sz=128"
+      "logoURL": "https://www.madewell.com/_next/static/media/apple-touch-icon-old.16358045.png"
     },
     {
       "id": "bday-michael-kors",
@@ -3575,10 +3575,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.michaelkors.com/about-kors-vip.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
-      "logoURL": "https://www.google.com/s2/favicons?domain=michaelkors.com&sz=128"
+      "logoURL": "https://www.michaelkors.com/on/demandware.static/Sites-mk_us-Site/-/default/dw638866b0/images/favicons/favicon-196x196.png"
     },
     {
       "id": "bday-old-navy",
@@ -3589,7 +3589,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://oldnavy.gap.com/customerService/info.do?cid=1095422",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=gap.com&sz=128"
     },
@@ -3602,9 +3602,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.rackroomshoes.com/rewards-info",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=rackroomshoes.com&sz=128"
+      "logoURL": "https://www.rackroomshoes.com/favicon.ico"
     },
     {
       "id": "bday-target",
@@ -3615,13 +3615,13 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.target.com/circle",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "duration": {
         "value": 30,
         "unit": "day"
       },
-      "logoURL": "https://www.google.com/s2/favicons?domain=target.com&sz=128"
+      "logoURL": "https://assets.targetimg1.com/static/images/apple-touch-icon-precomposed.png"
     },
     {
       "id": "bday-tecovas",
@@ -3632,10 +3632,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tecovas.com/p/birthday-program",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=tecovas.com&sz=128"
+      "logoURL": "https://www.tecovas.com/apple-touch-icon.png"
     },
     {
       "id": "bday-the-container-store",
@@ -3646,9 +3646,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.containerstore.com/organized-insider",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=containerstore.com&sz=128"
+      "logoURL": "https://images.containerstore.com/3.341.2.16130/images/favicon/apple-touch-icon.png?v=02-14-2022"
     },
     {
       "id": "bday-victoria-s-secret",
@@ -3659,9 +3659,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.victoriassecret.com/us/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=victoriassecret.com&sz=128"
+      "logoURL": "https://www.victoriassecret.com/assets/m6830-U8JMuEQjSoSZGFEaTl6bTg/images/android-chrome-192x192.png"
     },
     {
       "id": "bday-world-market",
@@ -3672,9 +3672,9 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.worldmarket.com/rewards-landing-page.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
-      "logoURL": "https://www.google.com/s2/favicons?domain=worldmarket.com&sz=128"
+      "logoURL": "https://www.worldmarket.com/on/demandware.static/Sites-World_Market-Site/-/default/dw130ea92f/images/favicons/favicon-512x512.png"
     },
     {
       "id": "bday-yankee-candle",
@@ -3685,7 +3685,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.yankeecandle.com/rewards.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=yankeecandle.com&sz=128"
     },
@@ -3698,7 +3698,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://drafthouse.com/victory",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=drafthouse.com&sz=128"
     },
@@ -3711,7 +3711,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.amctheatres.com/amcstubs",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.google.com/s2/favicons?domain=amctheatres.com&sz=128"
@@ -3725,7 +3725,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cinemark.com/movie-rewards-info",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=cinemark.com&sz=128"
     },
@@ -3738,7 +3738,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.daveandbusters.com/us/en/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "New card fee applies",
       "logoURL": "https://www.google.com/s2/favicons?domain=daveandbusters.com&sz=128"
@@ -3752,7 +3752,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.medievaltimes.com/birthday-code",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=medievaltimes.com&sz=128"
     },
@@ -3765,7 +3765,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.regmovies.com/regal-crown-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=regmovies.com&sz=128"
     },
@@ -3778,7 +3778,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.buildabear.com/birthday",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=buildabear.com&sz=128"
     },
@@ -3791,7 +3791,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chuckecheese.com/birthdayclub/",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=chuckecheese.com&sz=128"
     },
@@ -3804,10 +3804,10 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.redrobin.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "eligibility": "Purchase required",
-      "logoURL": "https://www.google.com/s2/favicons?domain=redrobin.com&sz=128"
+      "logoURL": "https://www.redrobin.com/themes/custom/redrobin/favicon/apple-touch-icon.png"
     },
     {
       "id": "bday-petsmart",
@@ -3818,7 +3818,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.petsmart.com/treats-rewards.html?origin=home&desc=treats&type=treatsbanner",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=petsmart.com&sz=128"
     },
@@ -3831,7 +3831,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.zipscarwash.com",
       "isFeatured": false,
-      "lastVerified": "2026-12-02T16:51:55Z",
+      "lastVerified": "2026-12-02T17:48:54Z",
       "source": "The Freebie Guy",
       "logoURL": "https://www.google.com/s2/favicons?domain=zipscarwash.com&sz=128"
     }
@@ -3843,14 +3843,14 @@
       "url": "https://freestuff.com/free-trials/?sort=value",
       "ok": true,
       "count": 66,
-      "fetchedAt": "2026-12-02T16:51:55Z"
+      "fetchedAt": "2026-12-02T17:48:54Z"
     },
     {
       "name": "The Freebie Guy",
       "url": "https://thefreebieguy.com/birthday-freebies/",
       "ok": true,
       "count": 198,
-      "fetchedAt": "2026-12-02T16:51:55Z"
+      "fetchedAt": "2026-12-02T17:48:54Z"
     }
   ]
 }
