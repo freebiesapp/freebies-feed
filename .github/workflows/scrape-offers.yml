@@ -1,0 +1,38 @@
+# Runs the scraper once a day and commits docs/offers.json.
+# Turn on GitHub Pages (Settings > Pages > Deploy from branch > main /docs) and the app can read
+# https://YOUR-USERNAME.github.io/YOUR-REPO/offers.json
+name: Scrape offers
+
+on:
+  schedule:
+    - cron: "0 13 * * *"   # 13:00 UTC, about 8 AM Eastern
+  workflow_dispatch:        # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: pip install -r scraper/requirements.txt
+      - name: Test parsers
+        working-directory: scraper
+        run: python -m unittest discover tests
+      - name: Scrape
+        working-directory: scraper
+        env:
+          SCRAPER_CONTACT: ${{ vars.SCRAPER_CONTACT }}
+        run: python scrape.py --out ../docs/offers.json
+      - name: Commit the feed if it changed
+        run: |
+          git config user.name "offers-bot"
+          git config user.email "offers-bot@users.noreply.github.com"
+          git add docs/offers.json
+          git diff --cached --quiet || git commit -m "Update offers $(date -u +%Y-%m-%d)"
+          git push
