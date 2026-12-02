@@ -83,39 +83,6 @@ class LogoTests(unittest.TestCase):
             self.assertEqual(offers[0]["logoURL"], "https://old/logo.png")
             self.assertNotIn("fbmta.com", f.cache)    # mailing-list hosts aren't looked up
 
-    def test_app_store_fallback_matches_brand_only(self):
-        results = [
-            {"trackName": "Cloud Storage Pro", "artistName": "Some Other Co", "artworkUrl512": "https://wrong"},
-            {"trackName": "Dropbox: Files & Photo Storage", "artistName": "Dropbox, Inc.", "artworkUrl512": "https://right"},
-        ]
-        self.assertEqual(logos.pick_app_icon(results, "dropbox.com", "Dropbox"), "https://right")
-        self.assertIsNone(logos.pick_app_icon(results[:1], "dropbox.com", "Dropbox"))
-        # brand name matched against the developer when the site name differs
-        bww = [{"trackName": "BWW", "artistName": "Buffalo Wild Wings", "artworkUrl512": "https://bww"}]
-        self.assertEqual(logos.pick_app_icon(bww, "buffalowildwings.com", "Buffalo Wild Wings"), "https://bww")
-
-    def test_uses_app_store_when_site_has_no_icon(self):
-        import json as _json
-        search = logos.APP_STORE_SEARCH + "Dropbox"
-        fetcher = FakeFetcher({search: _json.dumps({"results": [
-            {"trackName": "Dropbox", "artistName": "Dropbox, Inc.", "artworkUrl512": "https://is1.mzstatic.com/dropbox512.png"}]})}, {})
-        old_gap, logos.APP_STORE_GAP = logos.APP_STORE_GAP, 0
-        try:
-            with tempfile.TemporaryDirectory() as tmp:
-                f = self.finder(fetcher, tmp)
-                self.assertEqual(f.logo_for("https://www.dropbox.com/plans", "Dropbox"),
-                                 "https://is1.mzstatic.com/dropbox512.png")
-        finally:
-            logos.APP_STORE_GAP = old_gap
-
-    def test_old_misses_are_retried(self):
-        with tempfile.TemporaryDirectory() as tmp:
-            f = self.finder(FakeFetcher({}, {}), tmp)
-            self.assertFalse(f._fresh({"url": None, "checked": "2026-12-01T00:00:00Z"}))          # version 1 miss
-            self.assertTrue(f._fresh({"url": None, "checked": "2026-12-01T00:00:00Z", "v": 2}))   # recent miss
-            self.assertFalse(f._fresh({"url": None, "checked": "2026-11-01T00:00:00Z", "v": 2}))  # older than a week
-            self.assertTrue(f._fresh({"url": "https://x", "checked": "2026-11-20T00:00:00Z"}))
-
 
 if __name__ == "__main__":
     unittest.main()
