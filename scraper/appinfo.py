@@ -1,28 +1,11 @@
-"""Facts about each brand's platform, taken from its App Store listing.
+"""Facts about each brand's iPhone app, from Apple's public search API (no key needed).
 
-Apple's public search API (no key needed) returns, for each iPhone app, its name, developer,
-category, star rating, App Store link, a 512 px icon and the full description. For every offer
-this module finds the app that clearly belongs to the brand and keeps a short "about" block:
+For every offer this finds the app that clearly belongs to the brand and keeps only facts:
+name, category, star rating, rating count, App Store link and icon. The developer's description
+is never stored; wording.py writes the summary the app shows from these facts.
 
-    "about": {
-      "appName": "Spotify: Music and Podcasts",
-      "genre": "Music",
-      "rating": 4.8, "ratingCount": 2100000,
-      "appStoreURL": "https://apps.apple.com/us/app/spotify-music-and-podcasts/id324684580",
-      "summary": "With the Spotify app, you can play millions of songs ...",
-      "features": ["Listen offline", "Ad-free music", ...]      # up to 6, from the description
-    }
-
-Features come straight from the bullet points in the developer's own description; nothing is
-made up.
-
-Brands without a matching app (many restaurants' birthday rewards, gyms, websites) get the same
-block from their own website instead: the offer's sign-up page, or failing that the homepage.
-The summary is the page's own description (the one it writes for search results and link
-previews) and the features are the list items under a heading such as "Member benefits" or
-"Why join". Those blocks carry "source": "<domain>" and "sourceURL" so the app can credit them.
-
-Results are cached per domain in docs/app-cache.json (30 days, misses 7 days).
+Offers whose only link is a listing page are looked up by brand name instead, so they can link
+to the App Store. Results are cached in docs/app-cache.json (30 days, misses 7 days).
 """
 from __future__ import annotations
 
@@ -93,6 +76,16 @@ class AppStore:
         self._memo[term] = results
         return results
 
+    def find_by_brand(self, brand: str) -> dict | None:
+        """For offers whose only link is a listing page: the app whose name starts with the brand."""
+        name = squash(brand)
+        if len(name) < 4:
+            return None
+        for app in self.search(brand):
+            if squash(app.get("trackName", "")).startswith(name) or name in squash(app.get("artistName", "")):
+                return app
+        return None
+
     def find(self, site_url: str, brand: str) -> dict | None:
         host = urlparse(site_url).hostname or ""
         domain = parsers.base_domain(host) if host else ""
@@ -153,12 +146,12 @@ def extract_summary(description: str, limit: int = 240) -> str | None:
 
 
 def about_from_app(app: dict) -> dict:
-    description = app.get("description", "")
+    """Facts only: name, category, rating, link and icon. The description itself is never stored;
+    wording.py writes the summary the app shows."""
     about = {
         "appName": app.get("trackName"),
         "genre": app.get("primaryGenreName"),
-        "summary": extract_summary(description),
-        "features": extract_features(description),
+        "iconURL": app.get("artworkUrl512") or app.get("artworkUrl100"),
     }
     if app.get("averageUserRating"):
         about["rating"] = round(float(app["averageUserRating"]), 1)
@@ -238,6 +231,19 @@ class AboutFinder:
             self.cache = json.loads(cache_path.read_text(encoding="utf-8"))
         except (FileNotFoundError, ValueError):
             self.cache = {}
+        self._strip_copied_text()
+
+    def _strip_copied_text(self) -> None:
+        """Older caches held App Store descriptions and website text. Keep only the facts."""
+        for entry in self.cache.values():
+            about = entry.get("about")
+            if not about:
+                continue
+            if about.get("source") != "App Store":
+                entry["about"] = None
+            else:
+                about.pop("summary", None)
+                about.pop("features", None)
 
     def save(self) -> None:
         self.cache_path.parent.mkdir(parents=True, exist_ok=True)
@@ -255,17 +261,19 @@ class AboutFinder:
     def about_for(self, site_url: str, brand: str) -> dict | None:
         host = urlparse(site_url).hostname or ""
         domain = parsers.base_domain(host) if host else ""
-        if not domain or domain in parsers.NOT_A_BRAND_HOST:
+        by_brand = not domain or domain in parsers.NOT_A_BRAND_HOST
+        if by_brand and len(squash(brand)) < 4:
             return None
-        entry = self.cache.get(domain)
+        key = "brand:" + squash(brand) if by_brand else domain
+        entry = self.cache.get(key)
         if entry and self._fresh(entry):
             return entry.get("about")
         if self.lookups >= MAX_LOOKUPS_PER_RUN or getattr(self.app_store.fetcher, "offline", False):
             return entry.get("about") if entry else None
         self.lookups += 1
-        app = self.app_store.find(site_url, brand)
-        about = about_from_app(app) if app else self._about_from_website(site_url, domain)
-        self.cache[domain] = {"about": about, "checked": self.now.strftime("%Y-%m-%dT%H:%M:%SZ")}
+        app = self.app_store.find_by_brand(brand) if by_brand else self.app_store.find(site_url, brand)
+        about = about_from_app(app) if app else None
+        self.cache[key] = {"about": about, "checked": self.now.strftime("%Y-%m-%dT%H:%M:%SZ")}
         return about
 
 

@@ -334,6 +334,7 @@ def build_freestuff_offer(item: dict, detail: dict | None, *, featured: bool, no
         "lastVerified": now_iso,
         "source": FS_SOURCE,
         "sourcePageURL": item["url"],     # the FreeStuff page this offer was read from
+        "_raw": summary,                  # source wording; wording.py replaces it and removes this
     }
     duration = find_duration(title) or find_duration_after_for(summary)
     if duration and item["kind"] == "freeTrial":
@@ -445,6 +446,7 @@ def build_tfg_offers(rows: list[dict], *, now_iso: str) -> list[dict]:
             "lastVerified": now_iso,
             "source": TFG_SOURCE,
             "sourcePageURL": TFG_PAGE,
+            "_raw": row["text"],          # source wording; wording.py replaces it and removes this
         }
         validity = find_validity(row["text"])
         if validity:

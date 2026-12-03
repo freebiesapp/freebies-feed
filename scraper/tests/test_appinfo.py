@@ -64,7 +64,8 @@ class AppInfoTests(unittest.TestCase):
         self.assertEqual(about["ratingCount"], 123456)
         self.assertEqual(about["genre"], "Music")
         self.assertEqual(about["appStoreURL"], "https://apps.apple.com/us/app/tunes/id123")
-        self.assertEqual(len(about["features"]), 4)
+        self.assertNotIn("features", about)     # the developer's description is never stored
+        self.assertNotIn("summary", about)
         self.assertNotIn("artworkUrl512", about)
         self.assertEqual(about["source"], "App Store")
 
@@ -118,22 +119,40 @@ class AppInfoTests(unittest.TestCase):
         self.assertEqual(about["source"], "bagelco.com")
         self.assertEqual(about["sourceURL"], "https://www.bagelco.com/rewards")
 
-    def test_finder_uses_website_when_no_app(self):
+    def test_no_app_means_no_about(self):
         old_gap, appinfo.SEARCH_GAP = appinfo.SEARCH_GAP, 0
         try:
-            page = '<html><head><meta name="description" content="Earn rewards on every visit and enjoy a free treat for your birthday."></head><body></body></html>'
-            fetcher = FakeFetcher({appinfo.SEARCH_URL + "Bagel%20Co": json.dumps({"results": []}),
-                                   "https://www.bagelco.com/": page})
+            fetcher = FakeFetcher({appinfo.SEARCH_URL + "Bagel%20Co": json.dumps({"results": []})})
             with tempfile.TemporaryDirectory() as tmp:
                 finder = appinfo.AboutFinder(appinfo.AppStore(fetcher), Path(tmp) / "c.json",
                                              datetime(2026, 12, 2, tzinfo=timezone.utc))
-                about = finder.about_for("https://www.bagelco.com/rewards", "Bagel Co")   # rewards page 404s
-                self.assertEqual(about["source"], "bagelco.com")
-                self.assertEqual(about["sourceURL"], "https://www.bagelco.com/")
-                self.assertNotIn("features", about)
+                self.assertIsNone(finder.about_for("https://www.bagelco.com/rewards", "Bagel Co"))
         finally:
             appinfo.SEARCH_GAP = old_gap
 
+    def test_listing_page_links_look_up_the_app_by_brand(self):
+        old_gap, appinfo.SEARCH_GAP = appinfo.SEARCH_GAP, 0
+        try:
+            fetcher = FakeFetcher({appinfo.SEARCH_URL + "Tunes": json.dumps({"results": [APP]})})
+            with tempfile.TemporaryDirectory() as tmp:
+                finder = appinfo.AboutFinder(appinfo.AppStore(fetcher), Path(tmp) / "c.json",
+                                             datetime(2026, 12, 2, tzinfo=timezone.utc))
+                about = finder.about_for("https://freestuff.com/deals/2026/11/tunes-trial/", "Tunes")
+                self.assertEqual(about["appStoreURL"], "https://apps.apple.com/us/app/tunes/id123")
+        finally:
+            appinfo.SEARCH_GAP = old_gap
+
+    def test_old_cache_loses_copied_text(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "c.json"
+            path.write_text(json.dumps({
+                "tunes.com": {"checked": "2026-12-01T00:00:00Z", "about": {
+                    "appName": "Tunes", "summary": "Their words", "features": ["Their bullet"], "source": "App Store"}},
+                "bagelco.com": {"checked": "2026-12-01T00:00:00Z", "about": {
+                    "summary": "Website words", "source": "bagelco.com", "sourceURL": "https://www.bagelco.com/"}}}))
+            finder = appinfo.AboutFinder(appinfo.AppStore(FakeFetcher({})), path, datetime(2026, 12, 2, tzinfo=timezone.utc))
+            self.assertEqual(finder.cache["tunes.com"]["about"], {"appName": "Tunes", "source": "App Store"})
+            self.assertIsNone(finder.cache["bagelco.com"]["about"])
 
 if __name__ == "__main__":
     unittest.main()

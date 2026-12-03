@@ -34,6 +34,7 @@ import requests
 import appinfo
 import logos
 import parsers
+import wording
 
 log = logging.getLogger("scraper")
 
@@ -207,14 +208,15 @@ def scrape_tfg(fetcher, now_iso: str, max_details: int | None = None) -> list[di
 @dataclass
 class Source:
     key: str
-    name: str      # must match the "source" field the parser writes on each offer
+    name: str      # for the log only; the feed doesn't say where offers came from
     url: str
     scrape: Callable
+    prefix: str    # every offer id from this source starts with it ("fs-", "bday-")
 
 
 SOURCES = [
-    Source("freestuff", parsers.FS_SOURCE, FREESTUFF_URL, scrape_freestuff),
-    Source("freebieguy", parsers.TFG_SOURCE, TFG_URL, scrape_tfg),
+    Source("freestuff", parsers.FS_SOURCE, FREESTUFF_URL, scrape_freestuff, "fs-"),
+    Source("freebieguy", parsers.TFG_SOURCE, TFG_URL, scrape_tfg, "bday-"),
 ]
 
 
@@ -326,7 +328,8 @@ def run(fetcher, out_path: Path, *, only: str | None = None, max_details: int | 
 
     all_offers, new_changes, statuses, succeeded = [], [], [], 0
     for source in SOURCES:
-        prev_for_source = [o for o in previous_offers if o.get("source") == source.name]
+        # Last run's offers, reworded the same way so old and new compare like for like.
+        prev_for_source = wording.upgrade_previous([o for o in previous_offers if o["id"].startswith(source.prefix)])
         if only and source.key != only:
             all_offers.extend(prev_for_source)
             continue
@@ -336,7 +339,7 @@ def run(fetcher, out_path: Path, *, only: str | None = None, max_details: int | 
                 raise ScrapeError(f"only {len(offers)} offers vs {len(prev_for_source)} last run")
         except (FetchError, ScrapeError) as exc:
             log.error("%s failed: %s. Keeping its %d offers from last run.", source.name, exc, len(prev_for_source))
-            all_offers.extend(prev_for_source)
+            all_offers.extend(o for o in prev_for_source if not wording.is_source_site(o.get("signUpURL")))
             statuses.append({"name": source.name, "url": source.url, "ok": False, "error": str(exc)})
             continue
 
@@ -345,13 +348,17 @@ def run(fetcher, out_path: Path, *, only: str | None = None, max_details: int | 
         log.info("  %d offers got a sharper brand icon (%d sites checked so far)", sharper, logo_finder.lookups)
         with_about = appinfo.attach_about(offers, about_finder)
         log.info("  %d offers have App Store details", with_about)
+        offers, dropped = wording.reword_all(offers)
+        log.info("  reworded %d offers; skipped %d with no link to the brand itself", len(offers), dropped)
         all_offers.extend(offers)
         statuses.append({"name": source.name, "url": source.url, "ok": True, "count": len(offers), "fetchedAt": now_iso})
         if previous_feed is not None:   # the very first run is the baseline: nothing is "new"
             new_changes += detect_changes({o["id"]: o for o in prev_for_source}, offers, stamp, now_iso)
 
     changes = merge_change_history(previous_feed.get("changes", []) if previous_feed else [], new_changes, now)
-    feed = {"updatedAt": now_iso, "offers": all_offers, "changes": changes, "sources": statuses}
+    feed = {"updatedAt": now_iso, "offers": all_offers, "changes": changes}
+    for status in statuses:
+        log.info("Source %s: %s", status["name"], "ok, %d offers" % status["count"] if status["ok"] else status["error"])
 
     counts = {t: sum(c["type"] == t for c in new_changes) for t in ("new", "updated", "removed")}
     log.info("Total %d offers. This run: %d new, %d updated, %d removed.",

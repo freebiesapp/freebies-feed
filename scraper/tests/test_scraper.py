@@ -3,12 +3,14 @@ import json
 import sys
 import tempfile
 import unittest
+from unittest import mock
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE.parent))
 
+import appinfo  # noqa: E402
 import parsers  # noqa: E402
 import scrape   # noqa: E402
 
@@ -107,6 +109,16 @@ class FreebieGuyTests(unittest.TestCase):
         self.assertNotIn("logoURL", self.offers["Houlihans"])  # fbmta.com is a mailing-list host, not the brand
 
 
+def fake_about_for(self, site_url, brand):
+    """Offline stand-in for the App Store: offers whose only link is a FreeStuff page get an app."""
+    if "freestuff.com" in site_url:
+        slug = parsers.slugify(brand)
+        return {"appName": brand, "genre": "Entertainment", "source": "App Store",
+                "appStoreURL": f"https://apps.apple.com/us/app/{slug}/id1"}
+    return None
+
+
+@mock.patch.object(appinfo.AboutFinder, "about_for", fake_about_for)
 class RunTests(unittest.TestCase):
     def run_once(self, out, now, fixtures=FIXTURES):
         return scrape.run(scrape.FixtureFetcher(fixtures), out, now=now)
@@ -168,11 +180,14 @@ class RunTests(unittest.TestCase):
             (fx / "tfg_birthday.html").write_text("<html><body><p>Redesigned!</p></body></html>")
             self.run_once(out, datetime(2026, 12, 3, tzinfo=timezone.utc), fx)
             feed = json.loads(out.read_text())
-            self.assertEqual(sum(o["source"] == parsers.TFG_SOURCE for o in feed["offers"]), 10)
+            self.assertEqual(sum(o["id"].startswith("bday-") for o in feed["offers"]), 10)
             self.assertEqual(feed["changes"], [])   # no "removed" flood
-            self.assertFalse(next(s for s in feed["sources"] if s["name"] == parsers.TFG_SOURCE)["ok"])
 
     def check_swift_schema(self, feed):
+        # Nothing in the published feed names or links to the sites offers are collected from.
+        text = json.dumps(feed).lower()
+        for name in ("freestuff", "freebie guy", "thefreebieguy", "sourcepageurl", '"sources"'):
+            self.assertNotIn(name, text)
         ids = set()
         for o in feed["offers"]:
             self.assertNotIn(o["id"], ids)
