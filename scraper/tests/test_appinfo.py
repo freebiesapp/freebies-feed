@@ -64,8 +64,8 @@ class AppInfoTests(unittest.TestCase):
         self.assertEqual(about["ratingCount"], 123456)
         self.assertEqual(about["genre"], "Music")
         self.assertEqual(about["appStoreURL"], "https://apps.apple.com/us/app/tunes/id123")
-        self.assertNotIn("features", about)     # the developer's description is never stored
-        self.assertNotIn("summary", about)
+        self.assertEqual(len(about["features"]), 4)
+        self.assertTrue(about["summary"].startswith("Stream songs and podcasts anywhere."))
         self.assertNotIn("artworkUrl512", about)
         self.assertEqual(about["source"], "App Store")
 
@@ -142,7 +142,7 @@ class AppInfoTests(unittest.TestCase):
         finally:
             appinfo.SEARCH_GAP = old_gap
 
-    def test_old_cache_loses_copied_text(self):
+    def test_old_cache_drops_website_text_and_refreshes_apps(self):
         with tempfile.TemporaryDirectory() as tmp:
             path = Path(tmp) / "c.json"
             path.write_text(json.dumps({
@@ -151,7 +151,8 @@ class AppInfoTests(unittest.TestCase):
                 "bagelco.com": {"checked": "2026-12-01T00:00:00Z", "about": {
                     "summary": "Website words", "source": "bagelco.com", "sourceURL": "https://www.bagelco.com/"}}}))
             finder = appinfo.AboutFinder(appinfo.AppStore(FakeFetcher({})), path, datetime(2026, 12, 2, tzinfo=timezone.utc))
-            self.assertEqual(finder.cache["tunes.com"]["about"], {"appName": "Tunes", "source": "App Store"})
+            self.assertEqual(finder.cache["tunes.com"]["about"]["summary"], "Their words")
+            self.assertFalse(finder._fresh(finder.cache["tunes.com"]))   # saved by an older version: look up again
             self.assertIsNone(finder.cache["bagelco.com"]["about"])
 
 if __name__ == "__main__":

@@ -103,10 +103,16 @@ class LinkTests(unittest.TestCase):
 
 
 class AboutTests(unittest.TestCase):
-    def test_summary_written_from_facts(self):
+    def test_app_store_description_is_kept(self):
+        out = wording.reword(trial(about={"appName": "Tunes: Music", "genre": "Music", "source": "App Store",
+                                          "summary": "Their description.", "features": ["Their bullet"],
+                                          "iconURL": "https://is1.mzstatic.com/t.png"}))
+        self.assertEqual(out["about"], {"appName": "Tunes: Music", "genre": "Music", "summary": "Their description.",
+                                        "features": ["Their bullet"], "source": "App Store"})
+
+    def test_summary_written_from_facts_when_description_is_empty(self):
         out = wording.reword(trial(about={"appName": "Tunes: Music", "genre": "Music", "rating": 4.8,
                                           "ratingCount": 2_100_000, "source": "App Store",
-                                          "summary": "Their description.", "features": ["Their bullet"],
                                           "appStoreURL": "https://apps.apple.com/us/app/tunes/id1"}))
         self.assertEqual(out["about"]["summary"], "Tunes has an iPhone app, Tunes: Music, listed under Music on the "
                                                   "App Store. People rate it 4.8 out of 5 across 2.1M ratings.")

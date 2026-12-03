@@ -1,8 +1,8 @@
 """Facts about each brand's iPhone app, from Apple's public search API (no key needed).
 
-For every offer this finds the app that clearly belongs to the brand and keeps only facts:
-name, category, star rating, rating count, App Store link and icon. The developer's description
-is never stored; wording.py writes the summary the app shows from these facts.
+For every offer this finds the app that clearly belongs to the brand and keeps its name, category,
+star rating, App Store link, icon, and a short summary plus up to six feature lines taken from the
+developer's App Store description. The app labels that text as coming from the App Store.
 
 Offers whose only link is a listing page are looked up by brand name instead, so they can link
 to the App Store. Results are cached in docs/app-cache.json (30 days, misses 7 days).
@@ -29,6 +29,7 @@ CACHE_DAYS = 30
 RETRY_DAYS = 7
 MAX_LOOKUPS_PER_RUN = 250
 MAX_FEATURES = 6
+CACHE_VERSION = 2           # bump to make every cached app look itself up again
 
 
 def squash(text: str) -> str:
@@ -146,11 +147,14 @@ def extract_summary(description: str, limit: int = 240) -> str | None:
 
 
 def about_from_app(app: dict) -> dict:
-    """Facts only: name, category, rating, link and icon. The description itself is never stored;
-    wording.py writes the summary the app shows."""
+    """Name, category, rating, link and icon, plus a short summary and feature lines from the
+    App Store description (shown in the app under "Description from the App Store")."""
+    description = app.get("description", "")
     about = {
         "appName": app.get("trackName"),
         "genre": app.get("primaryGenreName"),
+        "summary": extract_summary(description),
+        "features": extract_features(description),
         "iconURL": app.get("artworkUrl512") or app.get("artworkUrl100"),
     }
     if app.get("averageUserRating"):
@@ -231,19 +235,14 @@ class AboutFinder:
             self.cache = json.loads(cache_path.read_text(encoding="utf-8"))
         except (FileNotFoundError, ValueError):
             self.cache = {}
-        self._strip_copied_text()
+        self._drop_website_text()
 
-    def _strip_copied_text(self) -> None:
-        """Older caches held App Store descriptions and website text. Keep only the facts."""
+    def _drop_website_text(self) -> None:
+        """Older caches held text copied from brand websites. Only App Store details are kept."""
         for entry in self.cache.values():
             about = entry.get("about")
-            if not about:
-                continue
-            if about.get("source") != "App Store":
+            if about and about.get("source") != "App Store":
                 entry["about"] = None
-            else:
-                about.pop("summary", None)
-                about.pop("features", None)
 
     def save(self) -> None:
         self.cache_path.parent.mkdir(parents=True, exist_ok=True)
@@ -251,6 +250,8 @@ class AboutFinder:
                                    encoding="utf-8")
 
     def _fresh(self, entry: dict) -> bool:
+        if entry.get("about") and entry.get("v") != CACHE_VERSION:
+            return False    # saved before descriptions were kept: look it up again once
         try:
             checked = datetime.strptime(entry["checked"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
         except (KeyError, ValueError):
@@ -273,7 +274,7 @@ class AboutFinder:
         self.lookups += 1
         app = self.app_store.find_by_brand(brand) if by_brand else self.app_store.find(site_url, brand)
         about = about_from_app(app) if app else None
-        self.cache[key] = {"about": about, "checked": self.now.strftime("%Y-%m-%dT%H:%M:%SZ")}
+        self.cache[key] = {"about": about, "checked": self.now.strftime("%Y-%m-%dT%H:%M:%SZ"), "v": CACHE_VERSION}
         return about
 
 

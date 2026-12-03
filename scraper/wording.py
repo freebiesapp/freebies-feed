@@ -7,7 +7,8 @@ sources' sentences and writes new ones from those facts, so nothing in the feed 
     summary      one sentence: "Try Strava free for 30 days, then $79.99 a year."
     details      short fact lines for the offer's "This trial" / "This perk" section
     eligibility  a short label, from a fixed list below
-    about        App Store facts only (name, category, rating); its summary is written here too
+    about        App Store details: name, category, rating, plus the developer's own summary and
+                 feature lines, which the app labels "Description from the App Store"
 
 It also makes sure the feed never points at the sites the offers were found on: sign-up links and
 logos that live on those sites are swapped for the brand's own (or the App Store), or dropped.
@@ -245,12 +246,17 @@ def compact_count(n: int) -> str:
 
 
 def about_block(about: dict | None, brand: str) -> dict | None:
-    """Keeps only App Store facts and writes the summary from them. Website blocks are dropped."""
+    """Keeps App Store details, including the developer's summary and features (the app credits the
+    App Store for them). Without a summary, writes one from the facts. Website blocks are dropped."""
     if not about or about.get("source") != "App Store":
         return None
-    out = {k: about[k] for k in ("appName", "genre", "rating", "ratingCount", "appStoreURL") if about.get(k)}
+    out = {k: about[k] for k in ("appName", "genre", "rating", "ratingCount", "appStoreURL", "summary", "features")
+           if about.get(k)}
     if not out.get("appName"):
         return None
+    if out.get("summary"):
+        out["source"] = "App Store"
+        return out
     genre = about.get("genre")
     sentence = f"{brand} has an iPhone app, {out['appName']}"
     if genre:
