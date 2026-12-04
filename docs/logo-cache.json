@@ -224,6 +224,11 @@
   "url": "https://www.buffalowildwings.com/brands/bww/apple-touch-icon.png",
   "v": 2
  },
+ "buildabear.com": {
+  "checked": "2026-12-04T08:16:11Z",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/0d/e0/b40de0c9-c392-191b-383b-3f601357bd6b/AppIconUnoApp-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+  "v": 2
+ },
  "canva.com": {
   "checked": "2026-12-03T00:49:36Z",
   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/84/51/0e/84510e17-e311-0070-9581-47de23ea10fa/AppIcon-0-0-1x_U007epad-0-11-0-85-220.png/512x512bb.jpg",
@@ -267,6 +272,16 @@
  "chipotle.com": {
   "checked": "2026-12-03T00:49:36Z",
   "url": "https://www.chipotle.com/etc.clientlibs/cmgaemacs/clientlibs/clientlib-base/resources/icon-192x192.png",
+  "v": 2
+ },
+ "chuckecheese.com": {
+  "checked": "2026-12-04T08:16:11Z",
+  "url": "https://www.chuckecheese.com/wp-content/uploads/2025/06/cropped-CEC_SocialLogo_512x512-192x192.jpg",
+  "v": 2
+ },
+ "cinemark.com": {
+  "checked": "2026-12-04T08:16:11Z",
+  "url": "https://www.cinemark.com/images/favicons/apple-touch-icon-152x152.png",
   "v": 2
  },
  "cinnabon.com": {
@@ -347,6 +362,11 @@
  "dashlane.com": {
   "checked": "2026-12-03T00:49:36Z",
   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4c/b7/c1/4cb7c1db-46ab-6674-11e8-7419cb01cecc/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+  "v": 2
+ },
+ "daveandbusters.com": {
+  "checked": "2026-12-04T08:16:11Z",
+  "url": "https://www.daveandbusters.com/content/dam/dnb/favicon.ico",
   "v": 2
  },
  "deezer.com": {
@@ -729,6 +749,11 @@
   "url": "https://www.meatballs.com/wp-content/themes/meatballs/assets/icons/favicon-196x196.png",
   "v": 2
  },
+ "medievaltimes.com": {
+  "checked": "2026-12-04T08:16:11Z",
+  "url": null,
+  "v": 2
+ },
  "meltingpot.com": {
   "checked": "2026-12-03T00:49:36Z",
   "url": "https://www.meltingpot.com/files/templates/1231/android-icon-192x192.png",
@@ -874,6 +899,11 @@
   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/58/45/44584537-7247-111b-bf20-7d49a229a628/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
   "v": 2
  },
+ "petsmart.com": {
+  "checked": "2026-12-04T08:16:11Z",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/66/5a/7b665a5e-b6df-12c1-b3eb-091262df19c9/PetSmart_AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
+  "v": 2
+ },
  "pfchangs.com": {
   "checked": "2026-12-03T00:49:36Z",
   "url": "https://www.pfchangs.com/assets/icons/apple-touch-icon.png",
@@ -957,6 +987,11 @@
  "redrobin.com": {
   "checked": "2026-12-03T00:49:36Z",
   "url": "https://www.redrobin.com/themes/custom/redrobin/favicon/apple-touch-icon.png",
+  "v": 2
+ },
+ "regmovies.com": {
+  "checked": "2026-12-04T08:16:11Z",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/2e/59/3f2e59cd-6b78-4875-989f-4ffe0b5b2e1f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
   "v": 2
  },
  "ritasice.com": {
@@ -1247,6 +1282,11 @@
  "zaxbys.com": {
   "checked": "2026-12-03T00:49:36Z",
   "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/ac/56/1cac56bc-648c-6723-645b-e2cc74fec0eb/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
+  "v": 2
+ },
+ "zipscarwash.com": {
+  "checked": "2026-12-04T08:16:11Z",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/16/ce/1416ced6-cf01-2531-c653-b2f563d9f39a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "v": 2
  }
 }
