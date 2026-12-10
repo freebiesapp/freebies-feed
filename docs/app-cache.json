@@ -205,7 +205,8 @@
  },
  "amcplus.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "amctheatres.com": {
   "about": {
@@ -445,7 +446,8 @@
  },
  "bdsgrill.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "benefitcosmetics.com": {
   "about": {
@@ -477,11 +479,13 @@
  },
  "benjerry.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "bigalssteaks.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "bigboy.com": {
   "about": {
@@ -601,7 +605,8 @@
  },
  "bluemercury.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "bostons.com": {
   "about": {
@@ -641,7 +646,7 @@
  },
  "brand:houlihans": {
   "about": null,
-  "checked": "2026-12-03T00:49:36Z",
+  "checked": "2026-12-10T03:59:18Z",
   "v": 2
  },
  "brand:menchies": {
@@ -660,7 +665,7 @@
  },
  "brand:mimiscafe": {
   "about": null,
-  "checked": "2026-12-03T00:49:36Z",
+  "checked": "2026-12-10T03:59:18Z",
   "v": 2
  },
  "britbox.com": {
@@ -788,7 +793,8 @@
  },
  "chevys.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "chick-fil-a.com": {
   "about": {
@@ -932,7 +938,8 @@
  },
  "coldstonecreamery.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "columbia.com": {
   "about": {
@@ -1247,7 +1254,8 @@
  },
  "dineatbuca.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "dippindots.com": {
   "about": {
@@ -1411,7 +1419,8 @@
  },
  "earlofsandwichusa.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "eastcoastwings.com": {
   "about": {
@@ -1528,7 +1537,8 @@
  },
  "eosfitness.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "espn.com": {
   "about": {
@@ -1791,7 +1801,8 @@
  },
  "greatamericancookies.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "grimaldispizzeria.com": {
   "about": {
@@ -1960,8 +1971,25 @@
   "v": 2
  },
  "ikessandwich.com": {
-  "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "about": {
+   "appName": "Ike’s Sandwiches",
+   "appStoreURL": "https://apps.apple.com/us/app/ikes-sandwiches/id1161317919",
+   "features": [
+    "Spin and redeem your reward within 6 days, starting the day after your purchase",
+    "Enjoy a new spin with your next qualifying order!",
+    "Friend Zone: Earn 10 hearts per $1 spent and unlock a free welcome sandwich",
+    "Inner Circle (1,500 hearts): Earn 12 hearts per $1 spent, plus a 500-heart bonus when you reach this tier",
+    "Ike’s Lovers (3,000 hearts): Earn 14 hearts per $1 spent, a FREE birthday sandwich, and a 1,000-heart bonus when you reach this tier"
+   ],
+   "genre": "Food & Drink",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/f3/33/26/f333262a-3adb-74f7-c7c4-42e9c4ba075c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
+   "rating": 4.8,
+   "ratingCount": 26126,
+   "source": "App Store",
+   "summary": "Love is at the heart of everything we do, and Ike’s Love Rewards is how we show it! Earn hearts with every purchase, redeem them for free Ike’s, and Spin the Bottle after every order for a mystery reward."
+  },
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "insomniacookies.com": {
   "about": {
@@ -2129,7 +2157,8 @@
  },
  "kendrascott.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "kohls.com": {
   "about": {
@@ -2270,7 +2299,8 @@
  },
  "logansroadhouse.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "loom.com": {
   "about": {
@@ -2352,7 +2382,8 @@
  },
  "maggianos.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "mailchimp.com": {
   "about": {
@@ -2373,7 +2404,8 @@
  },
  "marbleslab.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "mcalistersdeli.com": {
   "about": {
@@ -2405,11 +2437,13 @@
  },
  "meatballs.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "medievaltimes.com": {
   "about": null,
-  "checked": "2026-12-02T19:25:12Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "meltingpot.com": {
   "about": {
@@ -2638,7 +2672,8 @@
  },
  "oldchicago.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "olivegarden.com": {
   "about": {
@@ -2682,11 +2717,13 @@
  },
  "orangejulius.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "orangeleafyogurt.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "orangetheory.com": {
   "about": {
@@ -2816,7 +2853,8 @@
  },
  "paramountplus.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "peets.com": {
   "about": {
@@ -3149,7 +3187,8 @@
  },
  "rainforestcafe.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "raisingcanes.com": {
   "about": {
@@ -3238,7 +3277,8 @@
  },
  "rodiziogrill.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "rosettastone.com": {
   "about": {
@@ -3789,7 +3829,8 @@
  },
  "tecovas.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "texasroadhouse.com": {
   "about": {
@@ -4116,11 +4157,13 @@
  },
  "worldmarket.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "yankeecandle.com": {
   "about": null,
-  "checked": "2026-12-02T19:01:50Z"
+  "checked": "2026-12-10T03:59:18Z",
+  "v": 2
  },
  "ynab.com": {
   "about": {
