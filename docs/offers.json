@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:29:03Z",
+  "updatedAt": "2026-12-12T06:26:25Z",
   "offers": [
     {
       "id": "fs-apple-music-1-month-free-trial-2",
@@ -10,7 +10,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.apple.com/apple-music/",
       "isFeatured": true,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 1,
         "unit": "month"
@@ -52,7 +52,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://music.amazon.com/",
       "isFeatured": true,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/70/8b/b4708b67-e828-d56f-1555-3f57f35c7d29/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Amazon Music: Songs & Podcasts",
@@ -85,7 +85,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.spotify.com/us/premium/",
       "isFeatured": true,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 1,
         "unit": "month"
@@ -127,7 +127,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.ynab.com/",
       "isFeatured": true,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 34,
         "unit": "day"
@@ -167,7 +167,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.audible.com/",
       "isFeatured": true,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -209,7 +209,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.deezer.com/us/offers",
       "isFeatured": true,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 1,
         "unit": "month"
@@ -249,7 +249,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.dropbox.com/plans",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -283,7 +283,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://plus.espn.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 1,
         "unit": "month"
@@ -313,7 +313,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.fastmail.com/pricing/us/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -351,7 +351,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.iheart.com/podcast/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -389,7 +389,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.lastpass.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -427,7 +427,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.microsoft.com/en-us/microsoft-365/try",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 1,
         "unit": "month"
@@ -457,7 +457,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.onepeloton.com/membership",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -493,7 +493,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.salesforce.com/form/signup/freetrial-sales/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -523,7 +523,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.scribd.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -555,7 +555,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.strava.com/subscribe",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -595,7 +595,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.economist.com/subscribe?country=US",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 4,
         "unit": "week"
@@ -633,7 +633,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.wired.com/v2/offers/wira01045",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -671,7 +671,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://tv.youtube.com/welcome/?rd_rsn=lo",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 21,
         "unit": "day"
@@ -701,7 +701,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://1password.com/pricing/personal",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -736,7 +736,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://bitwarden.com/pricing/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -766,7 +766,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://close.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -796,7 +796,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.dashlane.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -833,7 +833,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://evernote.com/compare-plans",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -869,7 +869,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.intercom.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -899,7 +899,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.loom.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -937,7 +937,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://mailchimp.com/pricing/marketing/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -970,7 +970,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://miro.com/pricing/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -1008,7 +1008,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://monday.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -1046,7 +1046,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.squarespace.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -1084,7 +1084,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://acorn.tv/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -1123,7 +1123,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.amcplus.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -1146,7 +1146,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.britbox.com/us/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -1183,7 +1183,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.canva.com/pro/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "priceAfterTrial": 144.0,
       "billingPeriod": "year",
       "eligibility": "New customers only",
@@ -1213,7 +1213,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.coursera.org/courseraplus",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -1255,7 +1255,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.crunch.com/free-trial",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.crunch.com/favicon-196x196.png",
       "about": {
         "appName": "Crunch Fitness",
@@ -1289,7 +1289,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.duolingo.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 1,
         "unit": "week"
@@ -1322,7 +1322,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://eosfitness.com/free-pass",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "details": [
         "Free trial; length isn't listed",
         "Check the price after the trial before you start",
@@ -1339,7 +1339,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.fox.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 3,
         "unit": "day"
@@ -1376,7 +1376,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.fubo.tv/welcome",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "priceAfterTrial": 88.99,
       "billingPeriod": "month",
       "eligibility": "New customers only",
@@ -1406,7 +1406,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.goldsgym.com/free-pass/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "details": [
         "Free trial; length isn't listed",
         "Check the price after the trial before you start",
@@ -1432,7 +1432,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.headspace.com/subscriptions",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "priceAfterTrial": 12.99,
       "billingPeriod": "month",
       "eligibility": "New customers only",
@@ -1462,7 +1462,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.instacart.com/instacart-plus",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -1502,7 +1502,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.amazon.com/kindle-dbs/hz/subscribe/ku",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "New customers only",
       "details": [
         "Free trial; length isn't listed",
@@ -1538,7 +1538,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.lafitness.com/Pages/freepass.aspx",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/02/88/b9/0288b9f5-73ca-4319-cb0a-e1259356492a/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "LA Fitness Mobile",
@@ -1572,7 +1572,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://premium.linkedin.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "New customers only",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/61/3f/92/613f92e7-9be8-f07d-9cde-729379882e88/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -1608,7 +1608,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.orangetheory.com/en-us",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/9a/4e/a09a4ee4-7f44-2104-ba72-ad6025a8e386/AppIcon-0-0-1x_U007emarketing-0-6-0-P3-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Orangetheory Fitness",
@@ -1642,7 +1642,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.philo.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -1684,7 +1684,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.purebarre.com/free-class",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.purebarre.com/hubfs/PureBarre_Social_ProfilePhoto_Small%20(3).png",
       "about": {
         "appName": "Pure Barre",
@@ -1718,7 +1718,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.rosettastone.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "New customers only",
       "logoURL": "https://www.rosettastone.com/rsassets/favicon.ico",
       "about": {
@@ -1754,7 +1754,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.shipt.com/pricing",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -1796,7 +1796,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.shudder.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -1832,7 +1832,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.siriusxm.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "priceAfterTrial": 5.0,
       "billingPeriod": "month",
       "eligibility": "New customers only",
@@ -1870,7 +1870,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.uber.com/us/en/uber-one/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 4,
         "unit": "week"
@@ -1912,7 +1912,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.visible.com/free-trial",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 15,
         "unit": "day"
@@ -1950,7 +1950,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.adobe.com/acrobat/free-trial-download.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -1988,7 +1988,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.gaia.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -2028,7 +2028,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://krisp.ai/pricing/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -2058,7 +2058,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.monarch.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -2098,7 +2098,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://mubi.com/en/us",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -2128,7 +2128,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.nintendo.com/us/online/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -2168,7 +2168,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://otter.ai/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -2208,7 +2208,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.paramountplus.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -2229,7 +2229,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.semrush.com/pricing/seo-ai-search/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -2259,7 +2259,7 @@
       "requiresPaymentCard": true,
       "signUpURL": "https://www.disneyplus.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 3,
         "unit": "day"
@@ -2289,7 +2289,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.shopify.com/free-trial",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 3,
         "unit": "day"
@@ -2329,7 +2329,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.99restaurants.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.99restaurants.com/_nuxt/icons/icon_512x512.1a90cc.png",
       "about": {
         "appName": "99 Restaurants",
@@ -2362,7 +2362,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.abuelos.com/join-our-mi-abuelos-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://abuelos.b-cdn.net/dbcwp/wp-content/uploads/2018/03/Abuelos-Favicon-500x500.png",
       "about": {
         "appName": "Abuelo's Mexican Restaurant",
@@ -2388,7 +2388,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.applebees.com/sign-up",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5e/f4/63/5ef4633c-c49c-94a5-606c-dc4b3fd723f3/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Applebee’s",
@@ -2416,7 +2416,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://arbys.com/get-deals",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.arbys.com/brands/arbys/apple-touch-icon.png",
       "about": {
         "appName": "Arby’s - Pickup or Delivery",
@@ -2441,7 +2441,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bajafresh.com/clubbaja/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -2470,7 +2470,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bashas.com/bashas-birthday-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.bashas.com/wp-content/uploads/2026/10/cropped-Bashas_Favicon-192x192.jpg",
       "about": {
         "appName": "Bashas'",
@@ -2495,7 +2495,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bdsgrill.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.bdsgrill.com/apple-touch-icon.png",
       "details": [
@@ -2513,7 +2513,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.benihana.com/birthdays/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.benihana.com/wp-content/uploads/2024/11/cropped-favicon-192x192.png",
       "about": {
         "appName": "Benihana",
@@ -2539,7 +2539,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bigalssteaks.com/index.php/about/free-birthday-cheesesteak",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.google.com/s2/favicons?domain=bigalssteaks.com&sz=128",
       "details": [
         "A reward for members on their birthday",
@@ -2555,7 +2555,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bigboy.com/email-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.bigboy.com/icon.png?icon.0k9kp05-7-c__.png",
       "about": {
         "appName": "Frisch’s Big Boy Restaurants",
@@ -2580,7 +2580,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bjsrestaurants.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.bjsrestaurants.com/apple-touch-icon.png",
       "about": {
         "appName": "BJ's Restaurants",
@@ -2605,7 +2605,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.blackangus.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/d9/05/4fd905aa-f1a4-61fc-255c-e8b23f8b2ad2/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Black Angus Steakhouse",
@@ -2639,7 +2639,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://blackbeardiner.com/clubs/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://blackbeardiner.com/wp-content/uploads/2024/06/favicon-300x300.png",
       "about": {
         "appName": "Black Bear Diner",
@@ -2664,7 +2664,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bpgroupusa.com/app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/eb/6b/88eb6b9c-6a20-75ad-26ad-58f2a21a0a0c/AppIcon-1x_U007epad-0-1-85-220-0.png/512x512bb.jpg",
       "about": {
         "appName": "Boiling Point App",
@@ -2689,7 +2689,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bostons.com/my-rewards/index.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://bostons.imgix.net/favicon.png?fm=png&q=50&w=192&h=192",
       "about": {
         "appName": "Boston's Pizza USA",
@@ -2722,7 +2722,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.brueggers.com/rewards-program/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.brueggers.com/wp-content/uploads/2024/04/cropped-Brueggers-favicon-300x300.webp",
       "about": {
@@ -2749,7 +2749,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://dineatbuca.com/eclub/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://dineatbuca.com/wp-content/uploads/2026/07/cropped-buca-favicon-192x192.png",
       "details": [
         "Free ice cream or brownie",
@@ -2765,7 +2765,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.buffalowildwings.com/en/buffalo-circle/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 2,
         "unit": "week"
@@ -2804,7 +2804,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bk.com/royalperksterms",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1b/ac/c3/1bacc3af-3708-cf3a-26c4-a7da503ba95d/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "about": {
@@ -2837,7 +2837,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cpk.com/sign-up",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/58/24/a8/5824a866-d136-d371-70b8-e368a133789e/AppIcon-1x_U007epad-0-85-220-0.png/512x512bb.jpg",
       "about": {
         "appName": "California Pizza Kitchen (CPK)",
@@ -2867,7 +2867,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.carrabbas.com/offers",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/09/ca/a509cad2-c556-b390-ef5c-740910710dec/AppIcon-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
       "about": {
         "appName": "Carrabba's",
@@ -2892,7 +2892,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://cava.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/1a/d6/41/1ad64126-15df-ec96-6895-99e95fecc108/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "about": {
@@ -2919,7 +2919,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chevys.com/loyalty-program/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.google.com/s2/favicons?domain=chevys.com&sz=128",
       "details": [
         "Free entrée",
@@ -2935,7 +2935,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://one.chick-fil-a.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.chick-fil-a.com/wp-content/themes/cfa/favicon/apple-touch-icon.png",
       "about": {
@@ -2967,7 +2967,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chickensaladchick.com/download-our-app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.chickensaladchick.com/_nuxt/icons/icon_512x512.1d6081.png",
       "about": {
         "appName": "Chicken Salad Chick",
@@ -2992,7 +2992,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chilis.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/48/8e/dd/488edd63-b4ed-c745-2417-f3cffb3ab10c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Chilis",
@@ -3024,7 +3024,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chipotle.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.chipotle.com/etc.clientlibs/cmgaemacs/clientlibs/clientlib-base/resources/icon-192x192.png",
       "about": {
         "appName": "Chipotle",
@@ -3058,7 +3058,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cousinssubs.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4f/0f/21/4f0f21c5-e311-f2e0-4dd1-f5754d15d91a/AppIcon-0-0-1x_U007epad-0-11-0-sRGB-85-220.png/512x512bb.jpg",
       "about": {
@@ -3085,7 +3085,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.crackerbarrel.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/fe/2d/cefe2d8b-5b69-1979-6f3a-b047e4cb1684/AppIcon-0-1x_U007emarketing-0-11-0-85-220-0.png/512x512bb.jpg",
       "about": {
@@ -3112,7 +3112,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://deltaco.com/delyeahrewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d8/34/92/d834923c-610a-823c-f7f2-0ea9cf4acbc9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -3145,7 +3145,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dennys.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/2d/1d/022d1de7-87d9-6a92-7e43-8313c2219000/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Denny's",
@@ -3178,7 +3178,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://earlofsandwichusa.com/eclub/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://earlofsandwichusa.com/wp-content/uploads/2026/10/eos-favicon-512x512-transparent-head-only-dark-300x300.webp",
       "details": [
         "Free cookie or brownie",
@@ -3194,7 +3194,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://eastcoastwings.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/d2/60/e5/d260e520-ede3-2483-fc72-363f96992edf/AppIcon-eastcoastwings-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "East Coast Wings + Grill",
@@ -3227,7 +3227,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.einsteinbros.com/shmear-society-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.einsteinbros.com/apple-touch-icon.png",
       "about": {
@@ -3254,7 +3254,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.elchico.com/join-the-e-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.elchico.com/wp-content/uploads/2019/11/Elchico-logo.png",
       "about": {
         "appName": "El Chico",
@@ -3284,7 +3284,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.elpolloloco.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e1/9a/d1/e19ad115-bc8a-a934-c62b-63ad13dfc3d5/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -3311,7 +3311,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.famousdaves.com/email-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7b/3d/cd/7b3dcd4f-a7f5-df66-fd70-b53099a1a313/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Famous Dave's",
@@ -3344,7 +3344,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://fazolis.com/rewards-terms/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://fazolis.com/wp-content/uploads/sites/8/2024/02/favicon-5.png",
       "about": {
@@ -3371,7 +3371,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.firehousesubs.com/firehouse-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e0/f5/bc/e0f5bcea-609c-6f12-f9c3-6e5d6de25665/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "about": {
@@ -3403,7 +3403,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://firstwatch.com/update-preferences",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://firstwatch.com/wp-content/themes/firstwatch/assets/images/apple-touch-icon-precomposed.png",
       "about": {
@@ -3430,7 +3430,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.grimaldispizzeria.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase · Purchase required online",
       "logoURL": "https://grimaldispizzeria.b-cdn.net/dbcwp/wp-content/uploads/2022/07/Grimaldis-Favicon-500x500-1-300x300.png",
       "about": {
@@ -3466,7 +3466,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.hardees.com/myrewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.hardees.com/images/favicon.png",
       "about": {
@@ -3498,7 +3498,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.hooters.com/about/app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.hooters.com/assets/images/favicons/apple-touch-icon-152x152.png",
       "about": {
         "appName": "Hooters - Ordering and Rewards",
@@ -3529,7 +3529,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://houlihans.fbmta.com/members/UpdateProfile.aspx?Action=Subscribe&_Theme=23622320365",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "details": [
         "Free entrée",
         "Join the free rewards program to get it"
@@ -3544,7 +3544,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ihop.com/en/rewards/free-birthday-pancake",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/45/ea/ee/45eaeeda-7f3f-35fb-caa3-bfa862e6d4a6/AppIcon-0-0-1x_U007emarketing-0-0-0-11-0-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "IHOP",
@@ -3570,7 +3570,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ikessandwich.com/terms-of-use/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://ikessandwich.b-cdn.net/dbcwp/wp-content/uploads/2021/03/ike-favicon-500x500-1-300x300.png",
       "about": {
@@ -3605,7 +3605,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jackinthebox.com/app",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.jackinthebox.com/icon.png",
       "about": {
         "appName": "Jack in the Box® Order App",
@@ -3638,7 +3638,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jerseymikes.com/account/overview",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4f/06/d7/4f06d7ed-668c-c786-713b-ad150dadd469/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -3673,7 +3673,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jimmyjohns.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.jimmyjohns.com/icons/logo.png",
       "about": {
         "appName": "Jimmy John’s Sandwiches",
@@ -3706,7 +3706,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://logansroadhouse.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://logansroadhouse.com/wp-content/themes/sassapress/assets/images/menu/flame-red.png",
       "details": [
         "Free dessert",
@@ -3722,7 +3722,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.macaronigrill.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple116/v4/37/0c/71/370c7187-8a11-ebeb-dbc3-8fa8c21b6a09/AppIcon-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -3755,7 +3755,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.maggianos.com/e-club/?Action=Subscribe&Inputsource=W",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.google.com/s2/favicons?domain=maggianos.com&sz=128",
       "details": [
         "Free dessert",
@@ -3771,7 +3771,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.mcalistersdeli.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/db/d7/09/dbd70958-8763-1d1f-a9a0-e34f3f6cd27c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "McAlisters Deli",
@@ -3796,7 +3796,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.mcdonalds.com/us/en-us/mymcdonalds.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a5/e2/28/a5e2284a-b3b7-a133-e944-23440f73d1ab/AppIcon-US-0-0-1x_U007ephone-0-1-0-sRGB-0-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "McDonald's",
@@ -3821,7 +3821,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://assets.fbmta.com/clt/mimis/lp/join/2019/5/mimis.asp",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "details": [
         "Free ice cream or pastry",
         "Join the free rewards program to get it"
@@ -3836,7 +3836,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.moes.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/06/e6/c7/06e6c76a-c949-f016-b765-762052bfb09e/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Moe’s Southwest Grill",
@@ -3869,7 +3869,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.noodles.com/noodlegram/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.noodles.com/themes/custom/noodles/favicon/apple-touch-icon.png",
       "about": {
@@ -3896,7 +3896,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.notyouraveragejoes.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2c/7b/6a/2c7b6a80-c492-b4ab-8e5e-b3593d18be76/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -3924,7 +3924,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://oldchicago.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://oldchicago.com/wp-content/uploads/2021/04/cropped-favicon-192x192.png",
       "details": [
         "Free pizza",
@@ -3940,7 +3940,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.olivegarden.com/customer-service/joineclub-step1",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/68/8b/dc/688bdced-bd27-614e-5ad2-7d6d56fcc4c5/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Olive Garden Italian Kitchen",
@@ -3973,7 +3973,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.outback.com/offers",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/36/e1/28/36e128c7-de22-11d2-7bbc-3715c224cb2d/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "about": {
         "appName": "Outback Steakhouse",
@@ -3998,7 +3998,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.pfchangs.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.pfchangs.com/assets/icons/apple-touch-icon.png",
       "about": {
         "appName": "P.F. Chang's",
@@ -4031,7 +4031,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.pandaexpress.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ca/4e/a0/ca4ea04f-2060-1db0-61a7-2358ed158238/AppIcon-0-0-1x_U007emarketing-0-11-0-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Panda Express",
@@ -4062,7 +4062,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.papajohns.com/contact-us/frequently-asked-papa-rewards-birthday-questions.html#:~:text=The%20Birthday%20Reward%20is%20an,at%20participating%20U.S.%20restaurants%20only.",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -4093,7 +4093,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.papamurphys.com/myslice-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4d/71/99/4d7199c3-4d40-fa89-d900-9da8d28ebbfe/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Papa Murphy’s Take+Bake Pizza",
@@ -4124,7 +4124,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.peiwei.com/pei-wei-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.peiwei.com/wp-content/uploads/cropped-favicon-201x201.png",
       "about": {
         "appName": "Pei Wei",
@@ -4155,7 +4155,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.perkinsrestaurants.com/account/signup/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/44/58/45/44584537-7247-111b-bf20-7d49a229a628/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Perkins Restaurant & Bakery",
@@ -4180,7 +4180,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://pitapitusa.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.pitapitusa.com/favicon.ico?favicon.0b3bf435.ico",
       "about": {
@@ -4215,7 +4215,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.pizzahut.com/index.php#/hutrewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/be/83/f1/be83f138-974a-20cc-dbc6-835048343000/PizzaHut-0-0-1x_U007epad-0-1-sRGB-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Pizza Hut - Delivery & Takeout",
@@ -4249,7 +4249,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.popeyes.com/rewards/details",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/47/46/2f/47462fbd-0041-b777-90d7-ac55dd2763f1/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Popeyes® Chicken",
@@ -4274,7 +4274,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.potbelly.com/perks",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.potbelly.com/apple-touch-icon.png",
       "about": {
@@ -4301,7 +4301,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.qdoba.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c4/12/db/c412db15-fb82-be13-bf18-544d04d16ecb/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "about": {
@@ -4336,7 +4336,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.quiznos.com/loyalty/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://cdn-ilamobn.nitrocdn.com/IrJGhmsYCvvCAkPUjGXBOnlJrsinLlpt/assets/images/optimized/rev-a222ca3/www.quiznos.com/wp-content/themes/quiznos-2021/assets/img/icons/apple-touch-icon.png",
       "about": {
@@ -4368,7 +4368,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.rainforestcafe.com/event/join-landry-select-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Paid membership required",
       "logoURL": "https://www.google.com/s2/favicons?domain=rainforestcafe.com&sz=128",
       "details": [
@@ -4386,7 +4386,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.redlobster.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/51/63/f3/5163f3ba-39fa-d19e-69d3-66449ccc572c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Red Lobster Dining Rewards App",
@@ -4414,7 +4414,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.redrobin.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required · Needs a previous purchase",
       "logoURL": "https://www.redrobin.com/themes/custom/redrobin/favicon/apple-touch-icon.png",
       "about": {
@@ -4441,7 +4441,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.rodiziogrill.com/club-rodizio.aspx",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.rodiziogrill.com/files/templates/1490/android-chrome-192x192.png",
       "details": [
@@ -4459,7 +4459,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://rubios.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://rubios.com/wp-content/uploads/2022/12/favicon.png",
       "about": {
@@ -4486,7 +4486,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.rubytuesday.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/af/44/02af4403-696e-2d02-2319-ef62ba3f43b7/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Ruby Rewards",
@@ -4511,7 +4511,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.schlotzskys.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/c5/04/3c/c5043c89-f147-8501-3170-26e1a85f3f24/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -4538,7 +4538,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://slimchickens.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.slimchickens.com/apple-touch-icon.png",
       "about": {
@@ -4573,7 +4573,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.sonnysbbq.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.sonnysbbq.com/_nuxt/icons/icon_512x512.d1d547.png",
       "about": {
@@ -4600,7 +4600,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.meatballs.com/join-our-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.meatballs.com/wp-content/themes/meatballs/assets/icons/favicon-196x196.png",
       "details": [
         "Free entrée or dessert",
@@ -4616,7 +4616,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.subway.com/en-us/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/cc/28/bd/cc28bdfc-1bf3-a458-5795-ec3a0edbf601/AppIconRelease-0-1x_U007ephone-0-1-85-220-0.png/512x512bb.jpg",
       "about": {
         "appName": "Subway®",
@@ -4646,7 +4646,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tacocabana.com/my-tc/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.tacocabana.com/wp-content/uploads/2022/04/cropped-TC-Logo_Knockout_favicon_512x512-2-192x192.jpg",
       "about": {
         "appName": "Taco Cabana",
@@ -4671,7 +4671,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.texasroadhouse.com/vip-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.texasroadhouse.com/themes/texasroadhouse/favicon/apple-touch-icon.png",
       "about": {
@@ -4706,7 +4706,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://tgifridays.com/loyalty/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://sp-ao.shortpixel.ai/client/to_auto,q_lossless,ret_img,w_192,h_192/https://tgifridays.com/wp-content/uploads/2022/01/cropped-favicon-192x192.png",
       "about": {
@@ -4733,7 +4733,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.meltingpot.com/club-fondue.aspx",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.meltingpot.com/files/templates/1231/android-icon-192x192.png",
       "about": {
         "appName": "Melting Pot",
@@ -4756,7 +4756,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tijuanaflats.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.tijuanaflats.com/apple-touch-icon.png",
       "about": {
         "appName": "Tijuana Flats",
@@ -4789,7 +4789,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tucanos.com/club-tucanos",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/2b/09/10/2b0910b6-2683-acc9-f906-0a7ead76ccb8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -4816,7 +4816,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://wafflehouse.com/regulars-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.wafflehouse.com/wp-content/uploads/2026/06/WaffleHouseCircleLOGO_WhiteKeyLine-for-Site.png",
       "about": {
         "appName": "Waffle House Ordering",
@@ -4841,7 +4841,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://whataburger.com/home/signup",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.whataburger.com/assets/images/favIcons/apple-touch-icon.png",
       "about": {
         "appName": "Whataburger",
@@ -4874,7 +4874,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.whichwich.com/vibe-club-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -4908,7 +4908,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.wienerschnitzel.com/specials/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.wienerschnitzel.com/wp-content/uploads/2026/05/logo.png",
       "about": {
         "appName": "Wienerschnitzel",
@@ -4933,7 +4933,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.wingstop.com/email-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.wingstop.com/assets/images/wingstop_logo.ico",
       "about": {
         "appName": "Wingstop",
@@ -4964,7 +4964,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.zaxbys.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1c/ac/56/1cac56bc-648c-6723-645b-e2cc74fec0eb/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Zaxbys",
@@ -4989,7 +4989,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://7brew.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 1,
         "unit": "week"
@@ -5019,7 +5019,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.awrestaurants.com/deals",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a0/00/df/a000dff3-1277-4e21-cca1-81bf71dcedff/AppIcon-awrestaurants-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "A&W Restaurants",
@@ -5044,7 +5044,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://feedback.biggby.com/support/solutions/articles/66000484652-free-birthday-drink",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -5078,7 +5078,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cariboucoffee.com/caribou-perks/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -5109,7 +5109,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cinnabon.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/bd/09/cc/bd09cc07-d660-53d0-d424-d197b81014fe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Cinnabon",
@@ -5134,7 +5134,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dunkindonuts.com/en/dunkinrewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.dunkindonuts.com/brands/dun/apple-touch-icon.png",
       "about": {
         "appName": "Dunkin'",
@@ -5159,7 +5159,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://dunnbrothers.com/rewards-app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://dunnbrothers.com/wp-content/uploads/2017/07/cropped-favicon-192x192.png",
       "about": {
         "appName": "Dunn Brothers",
@@ -5184,7 +5184,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dutchbros.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -5213,7 +5213,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://hteao.com/app/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://hteao.com/wp-content/uploads/2024/08/HTeaO-CupIcon-01-300x300.webp",
       "about": {
         "appName": "HTeaO",
@@ -5243,7 +5243,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jamba.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/27/62/09/2762095a-b512-6021-1339-581f1863e217/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -5270,7 +5270,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://orangejulius.com/en-us/julius-league/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.google.com/s2/favicons?domain=orangejulius.com&sz=128",
       "details": [
@@ -5288,7 +5288,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.peets.com/pages/peetnik-rewards-terms-and-conditions",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 14,
         "unit": "day"
@@ -5327,7 +5327,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.planetsmoothie.com/vip/index.php",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/59/e6/2e59e617-347f-f079-0531-679a6aa5fa1f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Planet Smoothie",
@@ -5352,7 +5352,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.raisingcanes.com/caniac-club-rules/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3e/8d/87/3e8d8789-deb8-44fe-b426-2cc7ca4993e9/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "about": {
         "appName": "Raising Cane's Chicken Fingers",
@@ -5377,7 +5377,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.scooterscoffee.com/mobileapp/faqs",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier · Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/80/2c/06/802c0625-efe2-cd5d-563f-3f3f03bdde46/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -5404,7 +5404,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://shakeshack.com/personalized-offers",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -5433,7 +5433,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://smashburger.com/smashrewards-terms-conditions",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.smashburger.com/favicon-512.png",
       "about": {
         "appName": "Smashburger - Burgers & Shakes",
@@ -5464,7 +5464,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.smoothieking.com/healthy-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/b9/eb/6ab9ebf5-464f-e180-b5bd-850e56024419/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -5499,7 +5499,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.sonicdrivein.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.sonicdrivein.com/brands/sdi/apple-touch-icon.png",
       "about": {
@@ -5530,7 +5530,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.starbucks.com/terms/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://www.starbucks.com/apple-touch-icon.png",
       "about": {
@@ -5566,7 +5566,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.steaknshake.com/rewards/?id=1",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d1/c6/d0/d1c6d0a9-58cb-017e-5d98-137ce600131a/AppIcon-sns-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "STEAK N SHAKE",
@@ -5592,7 +5592,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tacobell.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8a/fa/46/8afa46d5-44e0-8a70-489e-731d4c809716/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Taco Bell Fast Food & Delivery",
@@ -5618,7 +5618,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tropicalsmoothiecafe.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/4f/d9/024fd9ec-1501-cac8-dc90-21e014e21f5c/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Tropical Smoothie Cafe",
@@ -5646,7 +5646,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.auntieannes.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/dd/c5/b1/ddc5b16e-04a0-7855-5e1c-ff7256090fcb/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -5673,7 +5673,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.baskinrobbins.com/en/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.baskinrobbins.com/etc/designs/br/favicons/apple-touch-icon.png",
       "about": {
         "appName": "Baskin-Robbins",
@@ -5698,7 +5698,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.benjerry.com/scoop-shops/flavor-fanatics",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.google.com/s2/favicons?domain=benjerry.com&sz=128",
       "details": [
         "Free ice cream",
@@ -5714,7 +5714,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.thecheesecakefactory.com/connect/questions",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.thecheesecakefactory.com/themes/custom/cake/favicon/apple-touch-icon.png",
       "about": {
@@ -5741,7 +5741,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.coldstonecreamery.com/mycsc/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.google.com/s2/favicons?domain=coldstonecreamery.com&sz=128",
       "details": [
         "$5 off",
@@ -5757,7 +5757,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://cornerbakerycafe.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://cornerbakerycafe.com/wp-content/uploads/2025/07/cropped-favicon-192x192.png",
       "about": {
         "appName": "Corner Bakery Cafe",
@@ -5782,7 +5782,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://crumblcookies.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.crumblcookies.com/favicons/apple-touch-icon.png",
       "about": {
@@ -5809,7 +5809,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.culvers.com/my-culvers",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/40/f2/fe/40f2fe06-1587-d221-b0e4-d15eb090ed01/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "about": {
@@ -5836,7 +5836,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dairyqueen.com/us-en/Blizzard-Fan-Club/?localechange=1&",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/58/b3/90/58b39027-7476-0aaa-6411-7fb780ff933b/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Dairy Queen® Food & Treats",
@@ -5861,7 +5861,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dippindots.com/dotcrazy/signup/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6a/b9/b9/6ab9b9a7-d743-f1a8-3deb-cfecea91abf3/AppIcon-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Dippin Dots",
@@ -5886,7 +5886,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ediblearrangements.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a3/ee/d0/a3eed00b-348e-e133-b9af-0624f124fcbf/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "about": {
@@ -5921,7 +5921,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.freddys.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.freddys.com/themes/custom/freddys/favicon/android-icon-192x192.png",
       "about": {
         "appName": "Freddy’s",
@@ -5951,7 +5951,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://friendlys.com/club-fun/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://friendlys.com/wp-content/uploads/2022/07/cropped-ms-icon-310x310-1-192x192.png",
       "about": {
         "appName": "Friendly’s Restaurant",
@@ -5976,7 +5976,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.greatamericancookies.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.greatamericancookies.com/wp-content/uploads/sites/2/2022/07/favicon-gac.png",
       "details": [
         "Free ice cream or cookie",
@@ -5992,7 +5992,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://insomniacookies.com/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.insomniacookies.com/apple-touch-icon.png",
       "about": {
         "appName": "Insomnia Cookies",
@@ -6023,7 +6023,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jasonsdeli.com/faq/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -6052,7 +6052,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.krispykreme.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fb/37/03/fb3703ce-900f-8535-d264-e61bfe251651/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
       "about": {
@@ -6079,7 +6079,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://lamadeleine.com/bonjour-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://lamadeleine.com/wp-content/uploads/2026/06/unnamed-300x300.png",
       "about": {
         "appName": "la Madeleine Bonjour Rewards",
@@ -6112,7 +6112,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.marbleslab.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.marbleslab.com/wp-content/uploads/2022/07/cropped-cropped-favicon-192x192.webp",
       "details": [
         "Free ice cream or cookie",
@@ -6128,7 +6128,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://registrationinfo.net/menchies",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "about": {
         "appName": "Menchie's",
         "genre": "Food & Drink",
@@ -6152,7 +6152,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://newks.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.newks.com/_nuxt/icons/icon_512x512.2d27c4.png",
       "about": {
         "appName": "Newk's Eatery",
@@ -6177,7 +6177,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.nothingbundtcakes.com/bundtastic-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.nothingbundtcakes.com/apple-touch-icon.png",
       "about": {
         "appName": "Nothing Bundt Cakes",
@@ -6207,7 +6207,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.orangeleafyogurt.com/rewards-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.google.com/s2/favicons?domain=orangeleafyogurt.com&sz=128",
       "details": [
         "Free ice cream",
@@ -6223,7 +6223,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.panerabread.com/en-us/mypanera/meet-mypanera.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.panerabread.com/apple-touch-icon.png",
       "about": {
         "appName": "Panera Bread",
@@ -6248,7 +6248,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.portillos.com/perks/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.portillos.com/cms/images/favicon/apple-touch-icon.png",
       "about": {
         "appName": "Portillo's",
@@ -6273,7 +6273,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.publix.com/myaccount/register?nav=header",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://images.publixcdn.com/cms/images/publix/favicons/publix196.png",
       "about": {
         "appName": "Publix",
@@ -6306,7 +6306,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ritasice.com/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d0/1e/2e/d01e2e7d-d455-3663-f4ef-f533cdc865ac/AppIconLive-0-0-1x_U007ephone-0-10-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Rita's Ice",
@@ -6335,7 +6335,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://sprinkles.com/perks",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d6/04/a3/d604a398-5490-bfe0-1cd4-55aab5c3f666/AppIcon-Sprinkles-0-0-1x_U007ephone-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -6371,7 +6371,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tcby.com/froyo-club/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/7e/35/9d/7e359d03-ed8f-a548-fdfd-b5137e5fcfbe/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "TCBY Frozen Yogurt",
@@ -6396,7 +6396,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.wendys.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.wendys.com/themes/custom/wendys_main/favicons/favicon-194x194.png",
       "about": {
@@ -6426,7 +6426,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.wetzels.com/rewardsfaq",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/59/f2/c2/59f2c2fd-89f9-9004-e85b-1494bf26080c/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Wetzel's Pretzels",
@@ -6456,7 +6456,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.yogurtland.com/realrewards/details/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.yogurtland.com/img/apple-touch-icon.png",
       "about": {
         "appName": "Yogurtland",
@@ -6489,7 +6489,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.aveda.com/birthday",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/02/68/5b/02685b7c-11d1-78e9-2495-fa3c6fbb2507/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -6516,7 +6516,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bareminerals.com/pages/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple126/v4/c2/dd/a6/c2dda67f-f328-1520-626f-186d44e6a085/AppIcon-0-0-1x_U007emarketing-0-0-0-10-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/512x512bb.jpg",
       "about": {
         "appName": "bareMinerals University",
@@ -6541,7 +6541,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.bathandbodyworks.com/loyalty-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -6579,7 +6579,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.benefitcosmetics.com/en-us/loyalty.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.benefitcosmetics.com/on/demandware.static/Sites-benco-us-Site/-/default/dw6db58ab4/images/favicons/favicon-192x192.png",
       "about": {
@@ -6606,7 +6606,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://bluemercury.com/pages/bluerewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.google.com/s2/favicons?domain=bluemercury.com&sz=128",
       "details": [
         "Free beauty gift",
@@ -6622,7 +6622,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://us.diptyqueparis.com/en-us/pages/diptyque-and-you",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/63/b2/0b/63b20b61-cb34-60ea-2af8-259ab5e206e0/AppIcon-0-0-1x_U007epad-0-0-0-1-0-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -6649,7 +6649,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.sephora.com/beauty/birthday-gift",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required online",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/79/9d/35/799d3571-0d83-0dfd-1fea-adb9afc7f899/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -6684,7 +6684,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.smashbox.com/account/loyalty/join.tmpl",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/84/aa/2f/84aa2ffc-3127-2749-cf68-52ac83950500/AppIcon-1x_U007emarketing-0-7-0-0-0-0-85-220-0.png/512x512bb.jpg",
       "about": {
@@ -6710,7 +6710,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ulta.com/rewards/birthday-gift",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required online",
       "logoURL": "https://www.ulta.com/favicon.ico",
       "about": {
@@ -6741,7 +6741,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.academy.com/shop/LogonForm",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.academy.com/static-assets/prod1central_component_registry_vol/assets/icons/favicon/favicon-144.png?v=3",
       "about": {
         "appName": "Academy Sports + Outdoors",
@@ -6775,7 +6775,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.acehardware.com/acerewards/index.jsp",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/83/86/ce/8386ced6-b95c-933b-058b-f53007956b85/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Ace Hardware: Home Improvement",
@@ -6808,7 +6808,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.aloyoga.com/pages/access",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.aloyoga.com/cdn/shop/t/5592/assets/android-icon-192x192.png?v=27760092443048076461795195320",
       "about": {
@@ -6836,7 +6836,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ae.com/us/en/myaccount/real-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.ae.com/agwa-ugp-assets/apple-touch-icon.png",
       "about": {
         "appName": "AE + Aerie",
@@ -6861,7 +6861,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.anthropologie.com/help/anthro-loyalty",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9e/db/0f/9edb0fd4-360c-e5a2-5470-5446cb380bf8/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Anthropologie",
@@ -6887,7 +6887,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://bananarepublic.gap.com/customerService/info.do?cid=1098875&sitecode=BRSSUNIFTD&mlink=55298%2C28882930%2Cfooter_ILP_explore_benefits",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/7c/24/6b7c243e-42fa-94e9-4d2c-46eed0a001de/AppIcon-Release-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Banana Republic: Shop Apparel",
@@ -6920,7 +6920,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.barnesandnoble.com/membership/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Paid membership required",
       "logoURL": "https://cdn.shopify.com/s/files/1/0674/5433/7265/files/global_bn-icon-192_a5a25a4d-f296-444e-ad67-a523f1ccc063.png?v=1793724056",
       "about": {
@@ -6947,7 +6947,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.columbia.com/rewardsprogram",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/89/5f/83/895f83a0-c4bc-5cbf-cf63-c9443d600d48/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Columbia Mobile Banking",
@@ -6979,7 +6979,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cvs.com/extracare/landing.jsp",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 7,
         "unit": "day"
@@ -7016,7 +7016,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.dsw.com/vip",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase · Reward varies by membership tier",
       "logoURL": "https://www.dsw.com/apple-touch-icon.e876b0ad88.png",
       "about": {
@@ -7048,7 +7048,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.famousfootwear.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/27/8b/9f/278b9f02-6fb6-53d3-d465-c344b977fffc/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -7076,7 +7076,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.hottopic.com/customer-service/hot-topic-rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/4e/d4/54/4ed45472-653c-a02b-baac-7f196b46e9cb/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Hot Topic: Pop Culture Fashion",
@@ -7101,7 +7101,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.ikea.com/us/en/ikea-family/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.ikea.com/apple-touch-icon.png",
       "about": {
@@ -7136,7 +7136,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.jcpenney.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Eligibility requirements apply",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/92/76/2d927643-c106-7663-8c2d-263a597e2e89/AppIcon-AppStore-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -7163,7 +7163,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.kendrascott.com/birthday-signup.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.kendrascott.com/mobify/bundle/2552/static/img/global/ks-apple-touch-icon.png",
       "details": [
         "A birthday discount",
@@ -7179,7 +7179,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.kohls.com/feature/rewards.jsp",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/46/3e/dd/463edda1-5ede-9029-21c6-0f83bb1b421a/AppIcon-Berry-0-0-1x_U007emarketing-0-6-0-sRGB-85-220.png/512x512bb.jpg",
       "about": {
@@ -7214,7 +7214,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.macys.com/customer-service/articles/macys-star-rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Needs a previous purchase",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/38/e3/3f/38e33f25-be1e-e74f-b866-c55a3e0462d5/AppIcon-0-0-1x_U007ephone-0-1-0-0-85-220.png/512x512bb.jpg",
       "about": {
@@ -7249,7 +7249,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.madewell.com/c/madewell-insider-faq/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.madewell.com/_next/static/media/apple-touch-icon-old.16358045.png",
       "about": {
         "appName": "Madewell",
@@ -7274,7 +7274,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.michaelkors.com/about-kors-vip.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://www.michaelkors.com/on/demandware.static/Sites-mk_us-Site/-/default/dw638866b0/images/favicons/favicon-196x196.png",
       "about": {
@@ -7301,7 +7301,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://oldnavy.gap.com/customerService/info.do?cid=1095422",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/6b/7c/24/6b7c243e-42fa-94e9-4d2c-46eed0a001de/AppIcon-Release-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Banana Republic: Shop Apparel",
@@ -7334,7 +7334,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.rackroomshoes.com/rewards-info",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.rackroomshoes.com/favicon.ico",
       "about": {
         "appName": "Rack Room Shoes",
@@ -7367,7 +7367,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.target.com/circle",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "duration": {
         "value": 30,
         "unit": "day"
@@ -7396,7 +7396,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.tecovas.com/p/birthday-program",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.tecovas.com/apple-touch-icon.png",
       "details": [
@@ -7414,7 +7414,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.containerstore.com/organized-insider",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://images.containerstore.com/3.341.2.16130/images/favicon/apple-touch-icon.png?v=02-14-2022",
       "about": {
         "appName": "The Container Store",
@@ -7439,7 +7439,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.victoriassecret.com/us/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.victoriassecret.com/assets/m6830-U8JMuEQjSoSZGFEaTl6bTg/images/android-chrome-192x192.png",
       "about": {
         "appName": "Victoria's Secret—Bras & More",
@@ -7464,7 +7464,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.worldmarket.com/rewards-landing-page.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.worldmarket.com/on/demandware.static/Sites-World_Market-Site/-/default/dw130ea92f/images/favicons/favicon-512x512.png",
       "details": [
         "15% off",
@@ -7480,7 +7480,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.yankeecandle.com/rewards.html",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.yankeecandle.com/mobify/bundle/22054/static/img/global/apple-touch-icon.png",
       "details": [
         "Free beauty gift",
@@ -7496,7 +7496,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://drafthouse.com/victory",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7e/91/40/7e9140b6-fe31-1dbd-f2b5-abec15400d19/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Alamo Drafthouse",
@@ -7529,7 +7529,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.amctheatres.com/amcstubs",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Reward varies by membership tier",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/9c/c5/fe/9cc5fe99-f55f-23df-3d2f-61bd09854ecb/icon-app-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "about": {
@@ -7556,7 +7556,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.cinemark.com/movie-rewards-info",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.cinemark.com/images/favicons/apple-touch-icon-152x152.png",
       "about": {
         "appName": "Cinemark Theatres",
@@ -7589,7 +7589,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.daveandbusters.com/us/en/rewards/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "New card fee applies",
       "logoURL": "https://www.daveandbusters.com/content/dam/dnb/favicon.ico",
       "about": {
@@ -7624,7 +7624,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.medievaltimes.com/birthday-code",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.google.com/s2/favicons?domain=medievaltimes.com&sz=128",
       "details": [
         "A birthday discount",
@@ -7640,7 +7640,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.regmovies.com/regal-crown-club",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/3f/2e/59/3f2e59cd-6b78-4875-989f-4ffe0b5b2e1f/AppIcon-0-0-1x_U007emarketing-0-8-0-sRGB-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Regal: Movie Tickets Made Easy",
@@ -7673,7 +7673,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.buildabear.com/birthday",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/b4/0d/e0/b40de0c9-c392-191b-383b-3f601357bd6b/AppIconUnoApp-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "Build-A-Bear Heart Messages",
@@ -7696,7 +7696,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.chuckecheese.com/birthdayclub/",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://www.chuckecheese.com/wp-content/uploads/2025/06/cropped-CEC_SocialLogo_512x512-192x192.jpg",
       "about": {
         "appName": "Chuck E. Cheese Fun Pass",
@@ -7722,7 +7722,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.redrobin.com/rewards",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "eligibility": "Purchase required",
       "logoURL": "https://www.redrobin.com/themes/custom/redrobin/favicon/apple-touch-icon.png",
       "about": {
@@ -7750,7 +7750,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.petsmart.com/treats-rewards.html?origin=home&desc=treats&type=treatsbanner",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/66/5a/7b665a5e-b6df-12c1-b3eb-091262df19c9/PetSmart_AppIcon-0-0-1x_U007ephone-0-0-0-1-0-0-sRGB-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "PetSmart",
@@ -7783,7 +7783,7 @@
       "requiresPaymentCard": false,
       "signUpURL": "https://www.zipscarwash.com",
       "isFeatured": false,
-      "lastVerified": "2026-12-11T06:29:03Z",
+      "lastVerified": "2026-12-12T06:26:25Z",
       "logoURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/14/16/ce/1416ced6-cf01-2531-c653-b2f563d9f39a/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "about": {
         "appName": "ZIPS Car Wash",
