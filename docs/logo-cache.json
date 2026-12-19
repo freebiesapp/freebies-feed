@@ -750,7 +750,7 @@
   "v": 2
  },
  "medievaltimes.com": {
-  "checked": "2026-12-12T06:26:25Z",
+  "checked": "2026-12-19T17:29:31Z",
   "url": null,
   "v": 2
  },
@@ -942,6 +942,11 @@
  "potbelly.com": {
   "checked": "2026-12-03T00:49:36Z",
   "url": "https://www.potbelly.com/apple-touch-icon.png",
+  "v": 2
+ },
+ "protonvpn.com": {
+  "checked": "2026-12-19T17:29:31Z",
+  "url": "https://www.protonvpn.com/favicons/apple-touch-icon.png",
   "v": 2
  },
  "publix.com": {
@@ -1182,6 +1187,11 @@
  "tijuanaflats.com": {
   "checked": "2026-12-03T00:49:36Z",
   "url": "https://www.tijuanaflats.com/apple-touch-icon.png",
+  "v": 2
+ },
+ "todoist.com": {
+  "checked": "2026-12-19T17:29:31Z",
+  "url": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/78/58/9c78589d-37b3-19c4-77eb-33a0a739781c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
   "v": 2
  },
  "tropicalsmoothiecafe.com": {

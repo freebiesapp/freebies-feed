@@ -3078,6 +3078,28 @@
   "checked": "2026-12-03T00:49:36Z",
   "v": 2
  },
+ "protonvpn.com": {
+  "about": {
+   "appName": "Proton VPN: Fast & Secure",
+   "appStoreURL": "https://apps.apple.com/us/app/proton-vpn-fast-secure/id1437005085",
+   "features": [
+    "Trusted by millions worldwide",
+    "No sign-up required, no data-selling",
+    "No ads, no tracking, no logs",
+    "Unblocks access to private internet and popular websites",
+    "Unlimited bandwidth for streaming and downloading",
+    "Hide your real IP address to browse anonymously"
+   ],
+   "genre": "Utilities",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1a/96/44/1a96446b-b5f7-c3e0-89de-dfeab714d160/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "rating": 4.6,
+   "ratingCount": 142864,
+   "source": "App Store",
+   "summary": "Proton VPN is the world's only free VPN app that is safe to use and respects your privacy."
+  },
+  "checked": "2026-12-19T17:29:31Z",
+  "v": 2
+ },
  "publix.com": {
   "about": {
    "appName": "Publix",
@@ -3902,6 +3924,28 @@
    "summary": "Welcome to the Tijuana Flats Rewards App! Our app lets you order delicious Tex-Mex for pickup or delivery and earn points, redeem available rewards of your choice and reach new tiers with endless opportunities."
   },
   "checked": "2026-12-03T00:49:36Z",
+  "v": 2
+ },
+ "todoist.com": {
+  "about": {
+   "appName": "Todoist: To Do List & Calendar",
+   "appStoreURL": "https://apps.apple.com/us/app/todoist-to-do-list-calendar/id572688855",
+   "features": [
+    "Turn chaos into clarity",
+    "Capture naturally",
+    "Professional power, no overhead",
+    "Lightweight teamwork",
+    "Built For iOS",
+    "Works Where You Work"
+   ],
+   "genre": "Productivity",
+   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/9c/78/58/9c78589d-37b3-19c4-77eb-33a0a739781c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+   "rating": 4.8,
+   "ratingCount": 131790,
+   "source": "App Store",
+   "summary": "You have enough on your plate without fighting your productivity tools. Todoist is the task manager that bridges personal and professional productivity, without the complexity tax."
+  },
+  "checked": "2026-12-19T17:29:31Z",
   "v": 2
  },
  "tropicalsmoothiecafe.com": {
